@@ -1,0 +1,5332 @@
+{
+  "base": "c55b6c25c8e4b671b0d6e4feb7523603347df554",
+  "candidate": "2b9fa671e40d11f5983ee1b6542d31193506ff7e",
+  "engines": [
+    {
+      "name": "Node v26.14.0",
+      "checks": {
+        "check": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": true
+        },
+        "fallback": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        }
+      },
+      "timings": {
+        "summaries": {
+          "binary1": {
+            "speedupInterval": [
+              0.9730032823218969,
+              1.0249042717873187
+            ],
+            "aaInterval": [
+              0.979030585981922,
+              1.0257118654944488
+            ],
+            "baselineNsPerOperation": 63.06409999999998,
+            "candidateNsPerOperation": 63.06185384615387,
+            "speedup": 0.9979897781524392,
+            "baselineVsBaseline": 1.0011170218950451
+          },
+          "binary2": {
+            "speedupInterval": [
+              0.9288679965443993,
+              0.9997709890109894
+            ],
+            "aaInterval": [
+              0.9847902068702402,
+              1.0220890500117863
+            ],
+            "baselineNsPerOperation": 70.03813846153844,
+            "candidateNsPerOperation": 70.77115384615388,
+            "speedup": 0.9857558842765464,
+            "baselineVsBaseline": 1.0094036171401033
+          },
+          "binary3": {
+            "speedupInterval": [
+              0.95103339104625,
+              0.9973812038014779
+            ],
+            "aaInterval": [
+              0.9763124978181753,
+              1.0052722441282949
+            ],
+            "baselineNsPerOperation": 90.50288461538454,
+            "candidateNsPerOperation": 91.9432692307692,
+            "speedup": 0.9825163156404302,
+            "baselineVsBaseline": 0.9841632423368463
+          },
+          "binary4": {
+            "speedupInterval": [
+              0.9699172929493267,
+              1.0009514631566585
+            ],
+            "aaInterval": [
+              0.9598895745371888,
+              0.9995641779710761
+            ],
+            "baselineNsPerOperation": 115.72820769230762,
+            "candidateNsPerOperation": 117.45160000000003,
+            "speedup": 0.9848608514145295,
+            "baselineVsBaseline": 0.9863559898819195
+          },
+          "binary7": {
+            "speedupInterval": [
+              0.9915837580181428,
+              1.015171242533831
+            ],
+            "aaInterval": [
+              0.9808844564497451,
+              1.027397838399456
+            ],
+            "baselineNsPerOperation": 144.3753307692307,
+            "candidateNsPerOperation": 144.0256461538461,
+            "speedup": 1.0015174223513132,
+            "baselineVsBaseline": 1.0025077758744096
+          },
+          "binary8": {
+            "speedupInterval": [
+              1.6975698564169242,
+              1.7786357664783856
+            ],
+            "aaInterval": [
+              0.9732303158524157,
+              1.0109722294826726
+            ],
+            "baselineNsPerOperation": 149.90705384615347,
+            "candidateNsPerOperation": 86.69743846153848,
+            "speedup": 1.7317477187280073,
+            "baselineVsBaseline": 0.9921733307180636
+          },
+          "binary64": {
+            "speedupInterval": [
+              6.6323532529679134,
+              6.8052449338707035
+            ],
+            "aaInterval": [
+              1.0000631662332753,
+              1.0192491414548004
+            ],
+            "baselineNsPerOperation": 606.1475625000003,
+            "candidateNsPerOperation": 90.41841666666646,
+            "speedup": 6.6937073259812525,
+            "baselineVsBaseline": 1.011263647056929
+          },
+          "binary1024": {
+            "speedupInterval": [
+              51.303530739914585,
+              56.55173372917298
+            ],
+            "aaInterval": [
+              0.9905039059015429,
+              1.0277716029260289
+            ],
+            "baselineNsPerOperation": 7848.516599999999,
+            "candidateNsPerOperation": 148.1583999999998,
+            "speedup": 52.361559297789896,
+            "baselineVsBaseline": 1.0114087444474447
+          },
+          "binary65536": {
+            "speedupInterval": [
+              71.38955747326115,
+              76.32325022786472
+            ],
+            "aaInterval": [
+              0.9962337421914833,
+              1.0310044946995014
+            ],
+            "baselineNsPerOperation": 447404.6249999999,
+            "candidateNsPerOperation": 6158.531250000098,
+            "speedup": 72.38890572261201,
+            "baselineVsBaseline": 1.0153190310325209
+          },
+          "integer8": {
+            "speedupInterval": [
+              1.1577954473602494,
+              1.2066868684821304
+            ],
+            "aaInterval": [
+              0.9854402481093477,
+              1.0356325627473812
+            ],
+            "baselineNsPerOperation": 271.45948181818187,
+            "candidateNsPerOperation": 232.00567272727267,
+            "speedup": 1.1659248053523348,
+            "baselineVsBaseline": 1.004596296603339
+          },
+          "roundtrip4096": {
+            "speedupInterval": [
+              2.9289606053604382,
+              3.0124841253005568
+            ],
+            "aaInterval": [
+              0.9704807984918209,
+              1.014236694884424
+            ],
+            "baselineNsPerOperation": 42728.88833333331,
+            "candidateNsPerOperation": 14435.86749999999,
+            "speedup": 2.951144660115494,
+            "baselineVsBaseline": 0.9943043720396005
+          },
+          "encodePlain": {
+            "speedupInterval": [
+              0.8765343311814181,
+              0.9325154634016738
+            ],
+            "aaInterval": [
+              0.9805772256659854,
+              1.0379451316151587
+            ],
+            "baselineNsPerOperation": 693.5637352941176,
+            "candidateNsPerOperation": 769.1715882352944,
+            "speedup": 0.9091990991181347,
+            "baselineVsBaseline": 1.0063377667393685
+          },
+          "roundtripPlain": {
+            "speedupInterval": [
+              0.9667271361100056,
+              0.989431073666356
+            ],
+            "aaInterval": [
+              0.9907622207156807,
+              1.0158603642233828
+            ],
+            "baselineNsPerOperation": 2101.4479166666715,
+            "candidateNsPerOperation": 2151.7673333333296,
+            "speedup": 0.9788216101531375,
+            "baselineVsBaseline": 1.0050863617128654
+          }
+        },
+        "samples": [
+          {
+            "order": "ABC",
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4099499.999999999,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4548957.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5839957.999999995,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7537458.000000001,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9296582.999999998,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9979332.999999996,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14518167.000000006,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19620041.000000015,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28537417.000000004,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15132749.999999987,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25561832.999999978,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11664375.000000007,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12725667.000000045,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4231916.000000006,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4549999.999999997,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5971874.999999997,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7621750.000000006,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9821458.000000007,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5610667.0000000065,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2173874.999999981,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 378708.99999998644,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 409165.999999999,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 13037000.000000006,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8808958.000000019,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13294665.99999995,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13262958.000000026,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4213833.000000001,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4533374.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5937124.999999994,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7439875.000000001,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9295958.999999981,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9795667.00000001,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14517249.99999999,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19323000.000000007,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 27958832.99999997,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14612083.999999981,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25318417.00000001,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11895417.00000001,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12806166.000000019,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "BCA",
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4102665.999999999,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4582540.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5918750.000000003,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7480417.000000003,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9306625.000000011,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5671249.999999986,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2155665.9999999967,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 376417.00000000355,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 391208.000000006,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 12881292.000000002,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8542124.999999998,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13309708,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12746749.999999963,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3980166.000000004,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4450916.999999997,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5913000.000000011,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7697499.999999991,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9270625.00000001,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9698667,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14379792.00000001,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19301792.000000007,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28226292,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14879916.999999978,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 26051333.999999996,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11655916.999999989,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12564041.999999972,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4003624.9999999995,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4525458.999999998,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5903250,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7388750.000000002,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9316499.99999999,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9805083.000000024,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14573666.000000004,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19336500,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 27928165.999999978,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14920083.999999974,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25145125.000000007,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11666415.99999997,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12544083,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "CAB",
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3895749.9999999995,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4548541.999999997,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 6028750.000000002,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7653666.999999999,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9348333.000000011,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9809750.000000007,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14236582.999999996,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19172750.000000007,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28021125.00000004,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15820541.999999989,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25807375.000000037,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11741542.000000037,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12389374.999999972,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3995916.9999999986,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4802667,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5895499.999999998,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7436667,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9451666.000000004,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9757291.999999978,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14510625.000000004,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19705208.000000026,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28730374.99999998,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14940459.000000032,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 26115082.99999997,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11736999.999999966,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12585875.000000045,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4093667.0000000037,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4880917.000000004,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5960834.000000006,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7573166.000000001,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9455749.999999994,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5450292.000000019,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2153499.99999998,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 349667.0000000108,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 388624.99999999045,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 12810583.000000007,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8673333.000000013,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12795458.999999994,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13016124.999999989,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "ACB",
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4152208.000000002,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4545957.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5982542.000000009,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7452459.000000005,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9698250.000000002,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9970000.000000028,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14985999.99999999,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19959042.00000001,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28475415.999999996,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14883125.000000007,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25789249.99999998,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12069250.000000011,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12692791.999999996,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4160625.0000000033,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4551791.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5951166.000000001,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7528374.999999997,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9214124.999999996,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9757750.000000015,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14460250.000000002,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19414500.000000004,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28192874.99999996,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14773792.000000015,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25427250.000000015,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11928791.000000047,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12562125.000000037,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4035875.000000004,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4894083.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5980750,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7445374.999999998,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9320083.000000011,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5492625.000000004,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2202124.9999999953,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 346916.00000002154,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 395874.9999999895,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 12333874.999999978,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8560791.999999993,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12421875,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12750167.000000034,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "CBA",
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4012542.0000000033,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4548875.000000003,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5889042.000000004,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7662999.999999996,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9351458.000000007,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9788500,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14372208.999999998,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19239458.000000015,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 27944916.000000034,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14699457.999999993,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25128124.999999955,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11898042.000000032,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12441332.999999985,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4204875.000000001,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4492375.000000003,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5865082.999999998,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7600916.999999995,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9341082.999999998,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5659999.999999996,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2166209.0000000093,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 402040.999999997,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 396957.9999999837,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 12676582.999999994,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8499374.999999987,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13611791.99999998,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13108999.999999981,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4288375.000000002,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4722417,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 6084874.999999996,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7600583,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9482166.000000007,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9722958.000000006,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14496375,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19437083,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28811334.000000045,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15374499.999999955,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25931666.000000007,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11765459.00000002,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12562667.000000034,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "BAC",
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4094625.0000000005,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4598542.000000002,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 6009707.999999989,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7721917.000000005,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9376291.999999978,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5697792.000000021,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2225624.9999999795,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 352332.99999998737,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 394917.00000002084,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 12692708.000000011,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8871332.999999993,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12889582.999999959,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12909499.99999998,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4185249.9999999963,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4555999.999999997,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5938999.999999993,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7553291.000000002,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9518541.999999996,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9730624.999999976,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14901375.000000002,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19925041.99999999,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28735375.000000034,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14794500.000000028,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 27378125.00000001,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12276959.000000034,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13258750.00000002,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4058917.000000001,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4495291.000000002,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5807541.000000001,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7499583.000000001,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9264709.000000011,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 10046791.999999981,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14621624.999999994,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19678167.000000004,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28414708.00000002,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14907167.000000015,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25324708.000000045,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11751624.99999999,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12480917.000000034,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "ABC",
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4070332.999999998,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4558541.999999995,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5869874.9999999935,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7508749.999999992,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9265458.999999993,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9534124.999999989,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14521417.000000013,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19622541.99999998,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28187416.99999998,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14729333.999999994,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25532749.999999963,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11813333.999999998,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12578666.999999996,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 10221125,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 11035374.999999994,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 15366040.999999996,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 9742833.999999987,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9568375.000000004,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5756665.999999995,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2128375.0000000056,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 370958.0000000017,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 396999.9999999914,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 12356167.000000028,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8571749.999999952,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13093416.999999989,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12843957.999999987,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4156792.000000003,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4485624.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5961125.000000009,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7516209.000000004,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9356832.999999994,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9818042.00000002,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14306916.000000002,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19233458.99999998,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 27935042.00000001,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14946957.999999994,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 26534375.00000001,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11585290.999999983,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12446874.999999978,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "BCA",
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4199832.999999998,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4601708.000000002,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 6277791.000000007,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 8007958.000000002,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9515292.000000017,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5765791.000000007,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2276292.000000012,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 355792.0000000081,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 390500.00000000297,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 13287125.000000004,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8780791.999999963,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13620625.000000019,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12982208.000000015,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4176750.0000000056,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4686207.9999999935,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 6386834.000000007,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7560457.999999997,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9619083.000000004,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9790875,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14623208.000000006,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19617750,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28299709.000000007,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14820999.99999997,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25914665.999999955,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11635208.000000034,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12433125.000000019,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4089165.9999999986,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4513458,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5734375,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7361916.999999992,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9435208.999999987,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9787833.000000006,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14648874.999999976,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19431457.999999993,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28193125.000000007,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14855875.000000026,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25748875,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12295041.000000026,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12844999.99999997,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "CAB",
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4081457.9999999977,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4551667.000000002,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5895540.999999994,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7553541.9999999935,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9583166.000000006,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9933458.000000002,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14570750.000000004,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19529415.999999996,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28290458,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15054249.999999968,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25448959.000000004,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11611499.999999978,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12629333.999999972,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4098832.999999999,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4652208.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5917874.999999995,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7550249.999999992,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9304708.000000006,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9778500.000000007,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14702540.999999996,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19006084.000000015,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28837958.000000015,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15151999.999999987,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25321874.999999978,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11852583.00000004,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12512667.000000022,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4015166.0000000005,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 5154916,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 6007541.000000004,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7508540.9999999935,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9354917,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5599500.0000000065,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2216791.0000000005,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 371291.99999998265,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 367999.999999995,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 13797499.999999985,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8574415.999999985,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12710333.999999989,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12881207.999999959,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "ACB",
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4033625.0000000005,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4495000.000000005,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5767541.999999992,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7663583.000000003,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9333584.000000002,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9706666.999999981,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14307792.000000006,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19167084.00000002,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28095000.000000026,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15036917.000000017,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25353082.99999997,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11767832.999999996,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12631500.000000017,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4149125.000000005,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4647542.000000001,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5868207.999999995,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 8067833.000000007,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9540416.99999999,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9894332.999999989,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14357167.000000004,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19402458.000000022,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28536875.000000007,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14935707.999999978,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 26124250.00000002,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12359749.999999963,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13113499.999999987,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4145541.0000000014,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4687374.999999996,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 6064500.000000009,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7646957.999999998,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9272958.000000017,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5947167.000000007,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2205958.00000001,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 369833.9999999973,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 393374.9999999918,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 12987541.99999999,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8656000.000000006,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13843457.999999998,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12911707.999999976,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "CBA",
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4103582.9999999935,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4534332.999999996,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5929666.999999995,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7609667.000000002,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9351083.999999985,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9740417.000000007,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14499249.999999989,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19678915.999999985,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28321916.999999985,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15144958.000000032,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25812042.00000002,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11998709.000000019,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12435124.99999997,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4083958.000000003,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4567166.999999998,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5952375.000000004,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7710708.999999994,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9309583.000000004,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5488041.000000009,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2139250.000000004,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 386207.99999998213,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 397165.9999999986,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 12710040.999999989,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8667040.999999983,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12536583.000000007,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12724333.000000002,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4185665.9999999977,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4558374.999999998,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5789208.000000002,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7478750.000000005,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9327958.00000001,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9653166.999999996,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14258541.999999978,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19813834.000000015,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 30313000.000000015,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14840583.000000037,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25127584.00000001,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11480000.000000019,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12300958.000000037,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "BAC",
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4095375.000000004,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4466332.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5889792,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7697917.000000004,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9368416.999999994,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 5532375.000000002,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 2162290.999999982,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 348333.9999999941,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 391209.0000000035,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 12617166.999999994,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 8718875.000000026,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13058417.00000002,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12933582.999999998,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4254083.999999999,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4481082.999999998,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5771750.000000011,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7535916.999999998,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9863000,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9596374.999999994,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 15335250.000000002,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 21899374.999999993,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 33956333.99999997,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 16379542.000000015,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25712832.99999999,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12109791.99999997,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12695958.000000019,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4322333,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4550291.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 6159875,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7921457.999999987,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9450333,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9860332.999999996,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14750833,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19546583,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29940458.999999974,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15002874.99999996,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 26035708,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 11667082.99999999,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12690625.000000011,
+                "witness": 24675000
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Node v24.15.0",
+      "checks": {
+        "check": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": true
+        },
+        "fallback": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        }
+      },
+      "timings": {
+        "summaries": {
+          "binary1": {
+            "speedupInterval": [
+              0.9680070157204138,
+              1.0509361648051587
+            ],
+            "aaInterval": [
+              1.001665426700974,
+              1.0267284368609826
+            ],
+            "baselineNsPerOperation": 58.24711538461544,
+            "candidateNsPerOperation": 58.420507692307666,
+            "speedup": 1.003540688804097,
+            "baselineVsBaseline": 1.0193163458411834
+          },
+          "binary2": {
+            "speedupInterval": [
+              0.9835824919859792,
+              1.0293143291080058
+            ],
+            "aaInterval": [
+              0.9734871108217064,
+              1.0254643549879148
+            ],
+            "baselineNsPerOperation": 63.72467692307687,
+            "candidateNsPerOperation": 63.70897692307693,
+            "speedup": 1.0102419397150553,
+            "baselineVsBaseline": 0.9931241491009339
+          },
+          "binary3": {
+            "speedupInterval": [
+              0.9962003801890027,
+              1.0597442522120217
+            ],
+            "aaInterval": [
+              0.9809701101449256,
+              1.0584895492078596
+            ],
+            "baselineNsPerOperation": 81.34551538461528,
+            "candidateNsPerOperation": 81.24679230769232,
+            "speedup": 1.0107741227480487,
+            "baselineVsBaseline": 0.9991670278944296
+          },
+          "binary4": {
+            "speedupInterval": [
+              0.9862869106870669,
+              1.042824853058137
+            ],
+            "aaInterval": [
+              0.9823390967550621,
+              1.0333902896699432
+            ],
+            "baselineNsPerOperation": 105.16025384615386,
+            "candidateNsPerOperation": 104.37307692307704,
+            "speedup": 1.0047182445076808,
+            "baselineVsBaseline": 1.0127434792056422
+          },
+          "binary7": {
+            "speedupInterval": [
+              0.9848761331951368,
+              1.0306730807587785
+            ],
+            "aaInterval": [
+              0.9776519232449122,
+              1.0153532340342224
+            ],
+            "baselineNsPerOperation": 131.6698692307691,
+            "candidateNsPerOperation": 132.2314153846154,
+            "speedup": 1.0024756624521545,
+            "baselineVsBaseline": 1.0048747793989414
+          },
+          "binary8": {
+            "speedupInterval": [
+              0.9806134721854004,
+              1.0332881668459364
+            ],
+            "aaInterval": [
+              0.9736713309027611,
+              1.031906301071935
+            ],
+            "baselineNsPerOperation": 138.25705384615395,
+            "candidateNsPerOperation": 138.15384615384622,
+            "speedup": 0.997635668827386,
+            "baselineVsBaseline": 0.9983310571838601
+          },
+          "binary64": {
+            "speedupInterval": [
+              0.9798006936368243,
+              1.0062039317228133
+            ],
+            "aaInterval": [
+              0.9843141728485642,
+              1.0166478308899927
+            ],
+            "baselineNsPerOperation": 573.000854166666,
+            "candidateNsPerOperation": 578.5850625000002,
+            "speedup": 0.9904953448457698,
+            "baselineVsBaseline": 0.9992261274221659
+          },
+          "binary1024": {
+            "speedupInterval": [
+              0.9472131476049552,
+              1.01301197022229
+            ],
+            "aaInterval": [
+              0.9953150400032041,
+              1.0248404127330115
+            ],
+            "baselineNsPerOperation": 7094.0833999999995,
+            "candidateNsPerOperation": 7318.4166000000005,
+            "speedup": 0.9693076038520261,
+            "baselineVsBaseline": 1.0071587015783754
+          },
+          "binary65536": {
+            "speedupInterval": [
+              0.985157618335681,
+              1.018746247696556
+            ],
+            "aaInterval": [
+              1.0026076455567554,
+              1.0240581481684312
+            ],
+            "baselineNsPerOperation": 452377.93749999965,
+            "candidateNsPerOperation": 448550.78125000023,
+            "speedup": 1.0067717569567272,
+            "baselineVsBaseline": 1.0068232806723874
+          },
+          "integer8": {
+            "speedupInterval": [
+              0.9856858849351882,
+              1.045384273126299
+            ],
+            "aaInterval": [
+              0.9945371490906605,
+              1.027218137961849
+            ],
+            "baselineNsPerOperation": 267.6030272727272,
+            "candidateNsPerOperation": 267.325381818182,
+            "speedup": 1.0062203377529089,
+            "baselineVsBaseline": 1.012038782530905
+          },
+          "roundtrip4096": {
+            "speedupInterval": [
+              0.9803336063766731,
+              1.0115929216752415
+            ],
+            "aaInterval": [
+              0.9890453417694108,
+              1.0192787025718184
+            ],
+            "baselineNsPerOperation": 41049.27000000003,
+            "candidateNsPerOperation": 41246.28416666667,
+            "speedup": 0.9951947333808626,
+            "baselineVsBaseline": 0.9957940526065465
+          },
+          "encodePlain": {
+            "speedupInterval": [
+              0.979363166203093,
+              1.0227205628099174
+            ],
+            "aaInterval": [
+              0.9719196295543997,
+              1.0141638681281377
+            ],
+            "baselineNsPerOperation": 745.4607941176452,
+            "candidateNsPerOperation": 751.9203529411748,
+            "speedup": 0.9956289566391425,
+            "baselineVsBaseline": 1.0027029844301318
+          },
+          "roundtripPlain": {
+            "speedupInterval": [
+              0.9904792201070314,
+              1.0208341510854222
+            ],
+            "aaInterval": [
+              0.9868607505921793,
+              1.0183303522520366
+            ],
+            "baselineNsPerOperation": 2203.2221666666674,
+            "candidateNsPerOperation": 2181.8785000000007,
+            "speedup": 1.0145654315211248,
+            "baselineVsBaseline": 1.0111852534256265
+          }
+        },
+        "samples": [
+          {
+            "order": "ABC",
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3712125.0000000005,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4405207.999999988,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5527167.00000002,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6802333.000000005,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8533208.000000002,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9008167.000000015,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13982042.000000035,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 18101499.99999999,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28803458.000000034,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14704416.999999978,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24607083.000000045,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12948708.000000011,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13317584.000000011,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3815083.0000000014,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4279750,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5359458.000000004,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6783125.000000012,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8642125.000000007,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9116124.999999983,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14270292.000000011,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 18331582.999999996,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28553791.99999999,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14610666.999999978,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24863666.000000022,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12661042.00000001,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13094207.999999981,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3634540.9999999986,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4068542.000000001,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5436332.999999991,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6683000.0000000065,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8441917.000000004,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8839875.000000006,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13753083.000000004,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17662749.99999999,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28620875.00000001,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14540666.000000045,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24750374.999999963,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12892459.000000032,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13184791.999999959,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "BCA",
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3786915.999999998,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4062207.999999998,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5148499.999999998,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6785375.000000002,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8504791.999999994,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9175250.000000006,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13814125.000000019,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 18260500.000000007,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29782416.99999995,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15828665.999999998,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25381749.999999955,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12744332.999999983,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13157333.999999993,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3796666.9999999995,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4198833.000000001,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5733917.000000006,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7180540.999999991,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9374542.000000006,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9111084.000000006,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14104416.000000015,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17700832.99999999,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28651083.00000003,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14838792.000000013,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25141542.000000015,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12760624.999999948,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13290333.000000032,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3813083.000000006,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4150874.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5343834.000000001,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6821832.999999998,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8575415.99999999,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9107874.99999998,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13688708.00000002,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17700166.999999993,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29340375.000000052,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14723999.999999989,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24866125.00000001,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12679207.99999996,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13115708.000000041,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "CAB",
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3660249.9999999977,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4120666,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5348083.000000003,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6921165.999999999,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8606208.00000001,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8940208.999999981,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13780334.000000011,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17680834.000000004,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28838957.999999993,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14728791.999999998,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24964958.000000022,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13063625.000000002,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13229124.999999953,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 4853332.999999999,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4675083.000000001,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 16324792.000000002,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 12853499.999999996,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 12496999.999999985,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9225458.000000004,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13805040.999999989,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17598000.000000015,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29777084.000000004,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15948250.00000003,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25446249.999999963,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12366708.000000017,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13186209.000000019,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3909834.0000000037,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4106292.0000000033,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5306832.999999997,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6993790.999999988,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8459083.000000007,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9000499.999999989,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13744499.999999989,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19234749.999999993,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28489708.000000007,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15071832.99999997,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24489209.000000015,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12396500.000000004,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12974500.000000035,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "ACB",
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3732084.0000000005,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4146249.999999995,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5241499.999999988,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6719832.999999994,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8393875.00000001,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9229959.000000007,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13732875.000000007,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17778542.000000015,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29135290.999999996,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14495333.000000017,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24587125.000000015,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12556375.000000002,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13139207.999999996,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3668665.999999995,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4123000.0000000047,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5300041.999999991,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6736417.000000003,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8585750.000000004,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8936874.999999987,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13717624.999999998,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17348375.000000004,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28570707.999999966,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14453874.999999981,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24466875.000000015,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13891291.000000024,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13427000.00000002,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3807749.9999999986,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4201374.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5187291.000000002,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6443874.999999992,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8652040.999999996,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8806333.999999993,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13883250.000000004,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17831333,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28875292,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14705834.00000004,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24747333.000000026,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12820958.999999959,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13130499.999999983,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "CBA",
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3700958,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4085040.9999999967,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5523417.000000009,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6745125.000000002,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8626999.999999981,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8945709.000000022,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13832832.999999994,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17608041.000000015,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28759292.000000015,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14817458.999999985,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25363874.99999995,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12494249.999999965,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13405666.999999994,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3848499.9999999944,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4202792.000000002,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5280625.000000001,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6736416.999999989,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8757292.000000007,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9269499.999999994,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13675083,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17714458.000000007,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28508292.00000004,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14515625,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24469207.99999998,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12889124.99999998,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12848792.000000004,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3725375.000000007,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4137957.9999999977,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5280457.999999996,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6625999.999999991,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8743207.999999996,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8919000.000000011,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13960332.99999999,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17944958.000000015,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28405709,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14539041.999999994,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24448250.00000003,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12930499.999999994,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13570541.999999989,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "BAC",
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3588791.0000000005,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4094249.9999999953,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5285792.000000001,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6806124.999999994,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8373167.000000009,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8833583.000000004,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13613625.000000013,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17866874.999999993,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 27947833.000000004,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14487291.000000028,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24387707.999999974,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12360999.99999999,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12989167.00000001,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3850166.0000000014,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4128292.000000002,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5265707.99999999,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6712792.000000007,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8465041,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8803166.000000004,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13698082.999999996,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17318375.000000004,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28471749.999999985,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15680375.000000026,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24311209.00000002,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12254124.999999987,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12865499.999999998,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3753667,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4203959.000000005,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5270457.999999991,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6672250.000000006,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8425834.00000001,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9041208.999999981,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13973000.000000013,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17774625.000000015,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28266332.999999974,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14620542,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24526291.999999955,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12608166.99999998,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13103666.999999974,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "ABC",
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3600416.000000003,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4063416.0000000037,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5288041.99999999,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6869750.00000001,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8567499.999999996,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8887750.000000011,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13754957.999999987,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17762458.00000001,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28933084.000000007,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15285957.999999994,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25272542.000000045,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12652291.999999989,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13190625.000000011,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3958916.9999999995,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4741792.000000004,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5230000.000000004,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6717125.00000001,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8511666.999999989,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9063458.999999994,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14052249.999999987,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 18597334.00000002,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28693958.000000007,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14622334.000000024,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24982916.999999985,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13178040.99999995,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13389249.999999948,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3778708.999999999,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4174083.0000000033,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5390625,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7185416.999999987,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8730666.000000013,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9034750.000000002,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13794249.999999978,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17558499.99999998,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28857832.99999997,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15034582.999999998,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24764000.00000001,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12310166.000000037,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12959583.00000001,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "BCA",
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3761624.9999999953,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4019708.0000000014,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5265957.999999998,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6893916.000000005,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8687041.000000007,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8915249.999999987,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13795999.999999993,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 18434666.99999999,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28783292.00000002,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14699957.999999981,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24351667.00000002,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12506042.000000035,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13021583.00000002,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3726750.000000003,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4357624.999999999,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5273125.000000007,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6639709.00000001,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8380082.999999999,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9230540.999999989,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13876667.000000026,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17685416.999999974,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28223082.999999974,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14667250.000000024,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24603124.999999978,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12681916.999999998,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13006292.00000003,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3624749.9999999986,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4068625.000000004,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5286874.999999995,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6690375.000000003,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8422790.999999989,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8903791.000000013,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13658999.999999993,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17633999.999999985,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28371916.999999996,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14587125.000000015,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24485208,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12861541.999999985,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13270040.999999993,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "CAB",
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3820624.9999999995,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4188874.999999996,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5314334.000000003,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6868000.000000009,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8855333.000000017,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8913083,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13578749.999999985,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17362832.999999996,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28678625.00000001,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14622749.999999996,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24447208.000000045,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12546832.999999993,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12963416.999999993,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3936500.0000000023,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4295541.999999997,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5625167.000000005,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7000957.999999997,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8991290.999999989,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9246250.000000004,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14299833.000000007,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 18700874.999999996,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29343750,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14966374.99999997,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25191499.999999963,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12666458.999999974,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13201041.000000032,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3745708.0000000005,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4060708.999999996,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5308042,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6972625.000000007,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8723707.999999987,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8948374.999999998,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14216708.000000011,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17993125.00000002,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29191665.999999996,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14803625.000000011,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25998749.999999974,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13258916,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13510957.999999959,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "ACB",
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3828541.9999999986,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4210417,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5624583.999999999,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 7226624.999999998,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 9427709.000000022,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9346582.999999981,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14468415.99999999,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 18741124.99999998,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29907708.000000015,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15011167,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24833124.999999996,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12904874.999999948,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13237624.99999998,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3728875.0000000023,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4220250,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5289792.000000006,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6987917.00000001,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8631042.000000007,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9148500.000000013,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13957542.000000019,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17689124.99999999,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29789333.999999996,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14613416.99999997,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24691167.000000007,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12728457.999999989,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13140790.99999998,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3683874.9999999935,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4109791.9999999986,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5254584.000000008,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6721666.999999996,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8535917.000000011,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8926000.000000017,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13888833.000000006,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 18127000.00000001,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28172708,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14752374.999999972,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24527625,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12951915.999999983,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 12967458.999999963,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "CBA",
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3752791.9999999995,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4173207.9999999953,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5323290.999999997,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6663584,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8697291.99999999,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9112333.000000007,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13756209.000000013,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17587083.000000007,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 29179250.000000026,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14563207.999999974,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 25048790.999999993,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13701416.999999993,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13109874.999999989,
+                "witness": 24675000
+              }
+            },
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3604667.000000006,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4172375.0000000023,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5281458.000000001,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6644166.999999996,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8627458.999999987,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8959500.00000002,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13904916.000000015,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 18344208.000000007,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28720542.000000022,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14587167.000000022,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24748207.999999978,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12490791.999999998,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13182957.999999985,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3759042.000000001,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4103875.0000000023,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5255707.999999998,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6886082.999999999,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8549582.999999985,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8957917.00000001,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13719625.000000007,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17375875.000000007,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28174000.000000034,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14675042.000000019,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24261500.00000001,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 13715708.000000006,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 14070708.000000024,
+                "witness": 24675000
+              }
+            }
+          },
+          {
+            "order": "BAC",
+            "B": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3888458,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4381166,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5543832.999999993,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6901875.000000004,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8562625.000000011,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9411167.000000006,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 14397166.999999996,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 19147290.999999996,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 30149459.000000037,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 15182250.000000011,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24866084,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12853334.000000019,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13088334.000000032,
+                "witness": 24675000
+              }
+            },
+            "A": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3889125,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4096374.999999995,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5225541.99999999,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6849000.000000004,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8433125.000000019,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 8965249.999999998,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13749082.999999985,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17707958.99999999,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28971291.999999948,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14712333.000000002,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24652040.999999996,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12651499.999999998,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13256041.99999998,
+                "witness": 24675000
+              }
+            },
+            "C": {
+              "binary1": {
+                "iterations": 65000,
+                "durationNs": 3799750.0000000033,
+                "witness": 3965000
+              },
+              "binary2": {
+                "iterations": 65000,
+                "durationNs": 4250124.999999997,
+                "witness": 5549401
+              },
+              "binary3": {
+                "iterations": 65000,
+                "durationNs": 5229540.999999997,
+                "witness": 5650977
+              },
+              "binary4": {
+                "iterations": 65000,
+                "durationNs": 6699541.9999999935,
+                "witness": 3965000
+              },
+              "binary7": {
+                "iterations": 65000,
+                "durationNs": 8832875.000000015,
+                "witness": 3965000
+              },
+              "binary8": {
+                "iterations": 65000,
+                "durationNs": 9463624.99999998,
+                "witness": 6040912
+              },
+              "binary64": {
+                "iterations": 24000,
+                "durationNs": 13843458.999999996,
+                "witness": 1464000
+              },
+              "binary1024": {
+                "iterations": 2500,
+                "durationNs": 17660250.00000002,
+                "witness": 152500
+              },
+              "binary65536": {
+                "iterations": 64,
+                "durationNs": 28228207.999999996,
+                "witness": 3904
+              },
+              "integer8": {
+                "iterations": 55000,
+                "durationNs": 14526166.000000047,
+                "witness": 4015000
+              },
+              "roundtrip4096": {
+                "iterations": 600,
+                "durationNs": 24741583.99999999,
+                "witness": 2545302
+              },
+              "encodePlain": {
+                "iterations": 17000,
+                "durationNs": 12665124.999999989,
+                "witness": 1768000
+              },
+              "roundtripPlain": {
+                "iterations": 6000,
+                "durationNs": 13082375.000000013,
+                "witness": 24675000
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

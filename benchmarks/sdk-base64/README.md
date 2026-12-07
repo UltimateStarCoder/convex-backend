@@ -9,7 +9,7 @@ git fetch https://github.com/UltimateStarCoder/convex-backend.git UltimateStarCo
 (cd npm-packages && pnpm --filter convex... install --frozen-lockfile)
 node benchmarks/sdk-base64/replay.cjs --repo . \
   --base c55b6c25c8e4b671b0d6e4feb7523603347df554 \
-  --candidate 8068d510c1e432f9807f00e7462d796524dfca29 \
+  --candidate 2b9fa671e40d11f5983ee1b6542d31193506ff7e \
   --check-only --output checks.json
 ```
 
@@ -42,3 +42,11 @@ Ordinary document encoding immediately after the preceding sequence of binary wo
 In the warmed interleaved workload of 100 plain encodes and one binary round trip, the overall group measured **1.314×** on Node 26 (interval 1.259–1.387×) and **1.818×** on JavaScriptCore (interval 1.715–1.983×).
 
 [Main workloads and raw timings](heldout.json) · [Isolated plain-document timings](isolated.json) · [Interleaved timings](interleaved.json) · [Final correctness results](final-check.json)
+
+## Native subarray conformance check
+
+Commit `2b9fa671e40d11f5983ee1b6542d31193506ff7e` checks a subarray once at module initialization before selecting the native path. The public SDK passed the same fixture suite on Node 24.15.0 with the experimental native method enabled, Node 24.22.3, Node 26.14.0, and JavaScriptCore.
+
+To exercise the flagged runtime with the replay script, pass `--node` a wrapper executable that runs Node 24.15.0 with `--js-base-64` and forwards its arguments. The command above selects the updated contribution revision.
+
+The 4 KiB document round trip measured 2.95× on Node 26.14.0 and 0.995× on the affected Node 24.15.0 runtime across 12 paired samples. Ordinary document encoding immediately after binary-heavy workloads measured 0.91× on Node 26.14.0. [Conformance checks](subarray-checks.json) · [Raw timings](subarray-timings.json)
