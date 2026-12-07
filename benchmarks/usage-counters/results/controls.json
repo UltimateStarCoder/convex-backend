@@ -1,0 +1,188 @@
+{
+  "baseline": "c55b6c25c8e4b671b0d6e4feb7523603347df554",
+  "candidate": "ae71654879b0b85935211cabbfe2e228b3d13c97",
+  "rustc": "1.98.0-nightly (13f1859f2 2026-06-27)",
+  "target": "aarch64-apple-darwin",
+  "operations": {
+    "single_hot": 100000,
+    "dense_cold_expiry": 1408
+  },
+  "estimates": {
+    "single_hot": {
+      "speedup": 1.5796337874445758,
+      "median_interval": [
+        1.556246798173088,
+        1.6491598464996708
+      ],
+      "base_ns_op": 155.12958,
+      "candidate_ns_op": 95.91042
+    },
+    "dense_cold_expiry": {
+      "speedup": 0.9824528591193424,
+      "median_interval": [
+        0.9647831813976788,
+        1.0224103455726865
+      ],
+      "base_ns_op": 4434.216619318182,
+      "candidate_ns_op": 4536.102272727273
+    }
+  },
+  "measurements": [
+    {
+      "single_hot": {
+        "base_ns_op": 216.6475,
+        "candidate_ns_op": 178.80041,
+        "speedup": 1.2116722774852697
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4958.924005681818,
+        "candidate_ns_op": 4830.285511363636,
+        "speedup": 1.0266316543847251
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 159.62542,
+        "candidate_ns_op": 101.87542,
+        "speedup": 1.5668688286143997
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4327.681818181818,
+        "candidate_ns_op": 4404.9765625,
+        "speedup": 0.9824528591193424
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 152.16083,
+        "candidate_ns_op": 95.50833,
+        "speedup": 1.593168156117901
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4260.416903409091,
+        "candidate_ns_op": 4409.239346590909,
+        "speedup": 0.966247592502121
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 152.145,
+        "candidate_ns_op": 95.55208,
+        "speedup": 1.5922730305818567
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4595.96875,
+        "candidate_ns_op": 4763.732244318182,
+        "speedup": 0.9647831813976788
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 148.31333,
+        "candidate_ns_op": 95.17584,
+        "speedup": 1.5583086001657565
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4268.051136363636,
+        "candidate_ns_op": 4951.5859375,
+        "speedup": 0.8619563893742147
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 151.50334,
+        "candidate_ns_op": 95.91042,
+        "speedup": 1.5796337874445758
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4341.825284090909,
+        "candidate_ns_op": 4246.65625,
+        "speedup": 1.0224103455726865
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 155.12958,
+        "candidate_ns_op": 95.86083,
+        "speedup": 1.618279124017599
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4175.3671875,
+        "candidate_ns_op": 4315.400568181818,
+        "speedup": 0.9675503169475603
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 147.38833,
+        "candidate_ns_op": 95.83416,
+        "speedup": 1.5379519161017323
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4318.330255681818,
+        "candidate_ns_op": 4270.566051136364,
+        "speedup": 1.0111845137093114
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 149.33875,
+        "candidate_ns_op": 95.96084,
+        "speedup": 1.556246798173088
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4434.216619318182,
+        "candidate_ns_op": 4536.102272727273,
+        "speedup": 0.9775389426244497
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 163.90292,
+        "candidate_ns_op": 95.41292,
+        "speedup": 1.7178273131144084
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4533.915482954545,
+        "candidate_ns_op": 4783.232954545455,
+        "speedup": 0.9478767866921501
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 158.86666,
+        "candidate_ns_op": 101.39667,
+        "speedup": 1.5667838006908905
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4571.911221590909,
+        "candidate_ns_op": 4452.533380681818,
+        "speedup": 1.026811217503059
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 172.15584,
+        "candidate_ns_op": 99.57625,
+        "speedup": 1.7288845482733082
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4610.913352272727,
+        "candidate_ns_op": 4554.982244318182,
+        "speedup": 1.0122791055935099
+      }
+    },
+    {
+      "single_hot": {
+        "base_ns_op": 165.99,
+        "candidate_ns_op": 100.65125,
+        "speedup": 1.6491598464996708
+      },
+      "dense_cold_expiry": {
+        "base_ns_op": 4614.611505681818,
+        "candidate_ns_op": 4619.821022727273,
+        "speedup": 0.9988723552233243
+      }
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "baseline": "c55b6c25c8e4b671b0d6e4feb7523603347df554",
+  "candidate": "ae71654879b0b85935211cabbfe2e228b3d13c97",
+  "rustc": "1.98.0-nightly (13f1859f2 2026-06-27)",
+  "target": "aarch64-apple-darwin",
+  "checks": {
+    "ops": 25500,
+    "state_checks": 25500,
+    "range_queries": 127500
+  },
+  "case_medians": {
+    "burst_live": 14.979332589816032,
+    "sparse_live": 5.759917486253889,
+    "mixed_rollup": 10.308494510910965,
+    "jump_expiry": 3.2963249010497333,
+    "seed_replay": 9.1710804350724,
+    "one_per_bucket": 2.6042398984240793
+  },
+  "paired_geomeans": [
+    6.323669307282194,
+    6.497888427919322,
+    6.341598332182324,
+    6.315265989475988,
+    6.538274023588031,
+    6.4855134631119284,
+    6.570491716680992,
+    6.203686279002024,
+    6.3769283099429,
+    6.593398830744447,
+    6.518966008677634,
+    6.366189513386964,
+    6.345056710984032
+  ],
+  "workload_geomean_median": 6.376928309942898,
+  "median_interval": [
+    6.323669307282194,
+    6.538274023588031
+  ],
+  "case_intervals": {
+    "burst_live": [
+      14.768012083075751,
+      15.295708404211828
+    ],
+    "sparse_live": [
+      5.591877556998075,
+      5.8785341843722065
+    ],
+    "mixed_rollup": [
+      10.14410630917922,
+      10.521712722543612
+    ],
+    "jump_expiry": [
+      3.1619108948778223,
+      3.312291063401459
+    ],
+    "seed_replay": [
+      8.934050188086406,
+      9.530861040068201
+    ],
+    "one_per_bucket": [
+      2.5588851123807967,
+      2.6600986015054944
+    ]
+  },
+  "measurements": [
+    {
+      "burst_live": {
+        "base_ns": 38955291,
+        "candidate_ns": 2591958,
+        "speedup": 15.029290983881683,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 31188791,
+        "candidate_ns": 5533708,
+        "speedup": 5.636146865718249,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 27758084,
+        "candidate_ns": 2606000,
+        "speedup": 10.6516055257099,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 13861334,
+        "candidate_ns": 4423833,
+        "speedup": 3.133331208479163,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 13602334,
+        "candidate_ns": 1538833,
+        "speedup": 8.83938283101545,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8525458,
+        "candidate_ns": 3331708,
+        "speedup": 2.5588851123807967,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 39093417,
+        "candidate_ns": 2611084,
+        "speedup": 14.972102391190786,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 32476209,
+        "candidate_ns": 5524542,
+        "speedup": 5.8785341843722065,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 27839334,
+        "candidate_ns": 2726625,
+        "speedup": 10.210180717920506,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14489625,
+        "candidate_ns": 4380583,
+        "speedup": 3.307693291052812,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 14502875,
+        "candidate_ns": 1455416,
+        "speedup": 9.964762652052746,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8717083,
+        "candidate_ns": 3430166,
+        "speedup": 2.5413006251009427,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 38484834,
+        "candidate_ns": 2605959,
+        "speedup": 14.768012083075751,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 32078125,
+        "candidate_ns": 5644959,
+        "speedup": 5.682614346711818,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 28436875,
+        "candidate_ns": 2930000,
+        "speedup": 9.7054180887372,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14099917,
+        "candidate_ns": 4385042,
+        "speedup": 3.215457685468007,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 14130709,
+        "candidate_ns": 1548334,
+        "speedup": 9.126395855157867,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8943334,
+        "candidate_ns": 3286500,
+        "speedup": 2.721233531112125,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 39867542,
+        "candidate_ns": 2641208,
+        "speedup": 15.094434819219085,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 31843875,
+        "candidate_ns": 5694666,
+        "speedup": 5.591877556998075,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 27596125,
+        "candidate_ns": 2639500,
+        "speedup": 10.455057776093957,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14242125,
+        "candidate_ns": 4606041,
+        "speedup": 3.0920534576222836,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 13710792,
+        "candidate_ns": 1534667,
+        "speedup": 8.934050188086406,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8714917,
+        "candidate_ns": 3348958,
+        "speedup": 2.6022771859187244,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 40448916,
+        "candidate_ns": 2712291,
+        "speedup": 14.913191836716635,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 31842500,
+        "candidate_ns": 5528291,
+        "speedup": 5.759917486253889,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 28485833,
+        "candidate_ns": 2611334,
+        "speedup": 10.908536786179019,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14525542,
+        "candidate_ns": 4309666,
+        "speedup": 3.370456550461219,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 13934708,
+        "candidate_ns": 1467041,
+        "speedup": 9.498512993161064,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8717042,
+        "candidate_ns": 3347250,
+        "speedup": 2.6042398984240793,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 39594750,
+        "candidate_ns": 2643292,
+        "speedup": 14.979332589816032,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 32122375,
+        "candidate_ns": 5546500,
+        "speedup": 5.791467592175246,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 28756834,
+        "candidate_ns": 2789625,
+        "speedup": 10.308494510910965,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14366208,
+        "candidate_ns": 4358250,
+        "speedup": 3.2963249010497333,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 14022833,
+        "candidate_ns": 1466167,
+        "speedup": 9.564280876598641,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8775500,
+        "candidate_ns": 3324791,
+        "speedup": 2.6394140263252637,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 40322417,
+        "candidate_ns": 2631042,
+        "speedup": 15.325645504708781,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 32013959,
+        "candidate_ns": 5397875,
+        "speedup": 5.930844823194312,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 27188500,
+        "candidate_ns": 2632625,
+        "speedup": 10.327524808888468,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14422583,
+        "candidate_ns": 4218709,
+        "speedup": 3.418719565630149,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 13974625,
+        "candidate_ns": 1466250,
+        "speedup": 9.530861040068201,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8542208,
+        "candidate_ns": 3247208,
+        "speedup": 2.6306316072145672,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 38520416,
+        "candidate_ns": 2706458,
+        "speedup": 14.23277804421868,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 30257709,
+        "candidate_ns": 5624542,
+        "speedup": 5.37958628453659,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 26154458,
+        "candidate_ns": 2578291,
+        "speedup": 10.14410630917922,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 13901292,
+        "candidate_ns": 4384875,
+        "speedup": 3.1702823911742066,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 13112291,
+        "candidate_ns": 1435792,
+        "speedup": 9.132444671651605,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8469750,
+        "candidate_ns": 3341250,
+        "speedup": 2.5349046015712684,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 39513000,
+        "candidate_ns": 2644583,
+        "speedup": 14.941107917580958,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 29899750,
+        "candidate_ns": 5368125,
+        "speedup": 5.569868436372104,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 26279708,
+        "candidate_ns": 2556166,
+        "speedup": 10.280908203927288,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 13965583,
+        "candidate_ns": 4216291,
+        "speedup": 3.312291063401459,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 13136792,
+        "candidate_ns": 1436834,
+        "speedup": 9.14287384624807,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8342916,
+        "candidate_ns": 3214542,
+        "speedup": 2.5953669294101616,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 39625916,
+        "candidate_ns": 2554625,
+        "speedup": 15.511441405294319,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 31768084,
+        "candidate_ns": 5307083,
+        "speedup": 5.9859783613710205,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 27478583,
+        "candidate_ns": 2634083,
+        "speedup": 10.431935136440272,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14403834,
+        "candidate_ns": 4350958,
+        "speedup": 3.3104971364926987,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 13879000,
+        "candidate_ns": 1472750,
+        "speedup": 9.423866915634019,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8751792,
+        "candidate_ns": 3218959,
+        "speedup": 2.7188268008384076,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 41380000,
+        "candidate_ns": 2705334,
+        "speedup": 15.295708404211828,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 32957709,
+        "candidate_ns": 5635666,
+        "speedup": 5.848059306566429,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 29327959,
+        "candidate_ns": 2787375,
+        "speedup": 10.521712722543612,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14705584,
+        "candidate_ns": 4503458,
+        "speedup": 3.2653982783896285,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 14388416,
+        "candidate_ns": 1512959,
+        "speedup": 9.510116268848,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 9023667,
+        "candidate_ns": 3436375,
+        "speedup": 2.625926157651595,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 41057334,
+        "candidate_ns": 2842042,
+        "speedup": 14.44642056662076,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 33583917,
+        "candidate_ns": 5931875,
+        "speedup": 5.66160227584027,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 28775708,
+        "candidate_ns": 2844834,
+        "speedup": 10.115074552680403,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14965083,
+        "candidate_ns": 4537208,
+        "speedup": 3.2983021717320433,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 13897250,
+        "candidate_ns": 1515334,
+        "speedup": 9.1710804350724,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 9084125,
+        "candidate_ns": 3414958,
+        "speedup": 2.6600986015054944,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    },
+    {
+      "burst_live": {
+        "base_ns": 40999375,
+        "candidate_ns": 2692084,
+        "speedup": 15.229604648294778,
+        "operations": 22000,
+        "digest": "abb69bbc3d690d7d"
+      },
+      "sparse_live": {
+        "base_ns": 32538334,
+        "candidate_ns": 5590042,
+        "speedup": 5.820767357383003,
+        "operations": 22000,
+        "digest": "e4e72b93b598b8c8"
+      },
+      "mixed_rollup": {
+        "base_ns": 28429208,
+        "candidate_ns": 2779458,
+        "speedup": 10.228327968978125,
+        "operations": 22000,
+        "digest": "a3487a7c46dabc62"
+      },
+      "jump_expiry": {
+        "base_ns": 14460209,
+        "candidate_ns": 4573250,
+        "speedup": 3.1619108948778223,
+        "operations": 22000,
+        "digest": "430033bff4fc1132"
+      },
+      "seed_replay": {
+        "base_ns": 13599584,
+        "candidate_ns": 1554167,
+        "speedup": 8.750400696964999,
+        "operations": 22000,
+        "digest": "63432c80a4b4ce53"
+      },
+      "one_per_bucket": {
+        "base_ns": 8709125,
+        "candidate_ns": 3348209,
+        "speedup": 2.6011294396496756,
+        "operations": 22000,
+        "digest": "31a9826990cda283"
+      }
+    }
+  ]
+}
