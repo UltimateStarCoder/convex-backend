@@ -1,0 +1,1779 @@
+{
+  "base": "c55b6c25c8e4b671b0d6e4feb7523603347df554",
+  "candidate": "3cea768f3a72a9e731d83ab1de00e6eb54350b3f",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "compiler": "rustc 1.98.0-nightly (13f1859f2 2026-06-27)\nbinary: rustc\ncommit-hash: 13f1859f2faf97a15664e655624baa7417fdc100\ncommit-date: 2026-06-27\nhost: aarch64-apple-darwin\nrelease: 1.98.0-nightly\nLLVM version: 22.1.8",
+  "checks": [
+    "check 14910 83638",
+    "check 28140 140152"
+  ],
+  "geomean": 7.700498106922024,
+  "cases": {
+    "first_after_full_scan": {
+      "speedup": 312.94354838709677,
+      "baseline_ns": 77269,
+      "proposed_ns": 255,
+      "baseline_bytes": 1052852,
+      "proposed_bytes": 1076,
+      "baseline_allocations": 3088,
+      "proposed_allocations": 6,
+      "baseline_cache_rows_cloned": 3072,
+      "proposed_cache_rows_cloned": 1,
+      "returned_rows": 1
+    },
+    "descending_bounded_page": {
+      "speedup": 62.51061946902655,
+      "baseline_ns": 72377,
+      "proposed_ns": 1133,
+      "baseline_bytes": 1373436,
+      "proposed_bytes": 15148,
+      "baseline_allocations": 2325,
+      "proposed_allocations": 29,
+      "baseline_cache_rows_cloned": 2304,
+      "proposed_cache_rows_cloned": 17,
+      "returned_rows": 17
+    },
+    "limited_prefix_partial": {
+      "speedup": 12.941538461538462,
+      "baseline_ns": 4171,
+      "proposed_ns": 324,
+      "baseline_bytes": 61026,
+      "proposed_bytes": 1176,
+      "baseline_allocations": 150,
+      "proposed_allocations": 8,
+      "baseline_cache_rows_cloned": 137,
+      "proposed_cache_rows_cloned": 1,
+      "returned_rows": 1
+    },
+    "fragmented_page": {
+      "speedup": 16.734727347273473,
+      "baseline_ns": 81632,
+      "proposed_ns": 4883,
+      "baseline_bytes": 1396265,
+      "proposed_bytes": 62851,
+      "baseline_allocations": 2694,
+      "proposed_allocations": 123,
+      "baseline_cache_rows_cloned": 2663,
+      "proposed_cache_rows_cloned": 100,
+      "returned_rows": 100
+    },
+    "warm_default_page": {
+      "speedup": 18.08298072402445,
+      "baseline_ns": 77449,
+      "proposed_ns": 4248,
+      "baseline_bytes": 1068328,
+      "proposed_bytes": 60576,
+      "baseline_allocations": 3093,
+      "proposed_allocations": 115,
+      "baseline_cache_rows_cloned": 3072,
+      "proposed_cache_rows_cloned": 100,
+      "returned_rows": 100
+    },
+    "full_drain": {
+      "speedup": 0.9452393223222978,
+      "baseline_ns": 115547,
+      "proposed_ns": 122241,
+      "baseline_bytes": 2325776,
+      "proposed_bytes": 1981664,
+      "baseline_allocations": 3098,
+      "proposed_allocations": 3096,
+      "baseline_cache_rows_cloned": 3072,
+      "proposed_cache_rows_cloned": 3072,
+      "returned_rows": 3072
+    },
+    "single_hit": {
+      "speedup": 1.0621761658031088,
+      "baseline_ns": 204,
+      "proposed_ns": 192,
+      "baseline_bytes": 1041,
+      "proposed_bytes": 1017,
+      "baseline_allocations": 7,
+      "proposed_allocations": 6,
+      "baseline_cache_rows_cloned": 1,
+      "proposed_cache_rows_cloned": 1,
+      "returned_rows": 1
+    },
+    "cold_miss": {
+      "speedup": 0.9879261363636364,
+      "baseline_ns": 1350,
+      "proposed_ns": 1361,
+      "baseline_bytes": 9040,
+      "proposed_bytes": 9040,
+      "baseline_allocations": 45,
+      "proposed_allocations": 45,
+      "baseline_cache_rows_cloned": 0,
+      "proposed_cache_rows_cloned": 0,
+      "returned_rows": 16
+    },
+    "narrow_default_page": {
+      "speedup": 0.9750905797101449,
+      "baseline_ns": 2153,
+      "proposed_ns": 2208,
+      "baseline_bytes": 30456,
+      "proposed_bytes": 30400,
+      "baseline_allocations": 58,
+      "proposed_allocations": 57,
+      "baseline_cache_rows_cloned": 44,
+      "proposed_cache_rows_cloned": 44,
+      "returned_rows": 44
+    },
+    "fragmented_miss_first": {
+      "speedup": 11.199376199616124,
+      "baseline_ns": 46816,
+      "proposed_ns": 4269,
+      "baseline_bytes": 561676,
+      "proposed_bytes": 35060,
+      "baseline_allocations": 1722,
+      "proposed_allocations": 129,
+      "baseline_cache_rows_cloned": 1619,
+      "proposed_cache_rows_cloned": 32,
+      "returned_rows": 32
+    }
+  },
+  "raw_sample_columns": [
+    "elapsed_ns_per_operation",
+    "planned_cache_rows",
+    "returned_rows",
+    "sum_rows"
+  ],
+  "pairs": [
+    {
+      "baseline": {
+        "first_after_full_scan": [
+          76410,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          73438,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4014,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          82242,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          76237,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          114422,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          216,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1391,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2115,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          46264,
+          1619,
+          32,
+          2080
+        ]
+      },
+      "proposed": {
+        "first_after_full_scan": [
+          218,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1129,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          305,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4864,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4233,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          120529,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          200,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1408,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2212,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4342,
+          32,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "proposed": {
+        "first_after_full_scan": [
+          219,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1089,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          300,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4830,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4317,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          126815,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          193,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1392,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2239,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4168,
+          32,
+          32,
+          2080
+        ]
+      },
+      "baseline": {
+        "first_after_full_scan": [
+          76294,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          70755,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4171,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          84230,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          77467,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          115568,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          205,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1375,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2174,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          46679,
+          1619,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "baseline": {
+        "first_after_full_scan": [
+          77269,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          71895,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4208,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          84081,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          79482,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          115809,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          202,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1377,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2124,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          46462,
+          1619,
+          32,
+          2080
+        ]
+      },
+      "proposed": {
+        "first_after_full_scan": [
+          246,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1127,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          528,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          5022,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4166,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          123479,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          184,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1377,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2179,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4085,
+          32,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "proposed": {
+        "first_after_full_scan": [
+          248,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1133,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          335,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          5023,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4585,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          122241,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          188,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1336,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2190,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4485,
+          32,
+          32,
+          2080
+        ]
+      },
+      "baseline": {
+        "first_after_full_scan": [
+          77610,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          70436,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4141,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          80644,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          77449,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          115547,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          207,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1378,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2242,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          45876,
+          1619,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "baseline": {
+        "first_after_full_scan": [
+          82427,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          78015,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4124,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          80459,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          77991,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          117848,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          205,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1386,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2230,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          48196,
+          1619,
+          32,
+          2080
+        ]
+      },
+      "proposed": {
+        "first_after_full_scan": [
+          277,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1169,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          324,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4917,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4276,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          119973,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          188,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1325,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2111,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4212,
+          32,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "proposed": {
+        "first_after_full_scan": [
+          277,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1176,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          325,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4883,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4254,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          126065,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          206,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1361,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2208,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4269,
+          32,
+          32,
+          2080
+        ]
+      },
+      "baseline": {
+        "first_after_full_scan": [
+          75907,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          73014,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4206,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          81014,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          76925,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          119005,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          199,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1335,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2153,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          48719,
+          1619,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "baseline": {
+        "first_after_full_scan": [
+          76460,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          70425,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4214,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          80600,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          81042,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          114479,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          192,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1295,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2126,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          46816,
+          1619,
+          32,
+          2080
+        ]
+      },
+      "proposed": {
+        "first_after_full_scan": [
+          303,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1142,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          335,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4869,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4189,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          124598,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          189,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1369,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2271,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4179,
+          32,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "proposed": {
+        "first_after_full_scan": [
+          255,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1130,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          434,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4852,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4203,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          120050,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          192,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1356,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2241,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4321,
+          32,
+          32,
+          2080
+        ]
+      },
+      "baseline": {
+        "first_after_full_scan": [
+          79878,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          70637,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4020,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          80400,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          78426,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          121175,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          204,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1333,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2128,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          46539,
+          1619,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "baseline": {
+        "first_after_full_scan": [
+          80340,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          72892,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4030,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          79984,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          76944,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          115226,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          214,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1350,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2185,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          47757,
+          1619,
+          32,
+          2080
+        ]
+      },
+      "proposed": {
+        "first_after_full_scan": [
+          256,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1111,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          325,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4804,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4445,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          123663,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          189,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1324,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2182,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4133,
+          32,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "proposed": {
+        "first_after_full_scan": [
+          261,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1186,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          310,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4888,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4255,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          127169,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          199,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1406,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2262,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4303,
+          32,
+          32,
+          2080
+        ]
+      },
+      "baseline": {
+        "first_after_full_scan": [
+          77385,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          73163,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4303,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          83791,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          74664,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          115366,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          195,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1313,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2138,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          47501,
+          1619,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "baseline": {
+        "first_after_full_scan": [
+          76598,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          72377,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4078,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          81632,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          78612,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          116003,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          213,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1331,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2172,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          46972,
+          1619,
+          32,
+          2080
+        ]
+      },
+      "proposed": {
+        "first_after_full_scan": [
+          252,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1225,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          308,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4878,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4217,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          122035,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          218,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1365,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2180,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4417,
+          32,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "proposed": {
+        "first_after_full_scan": [
+          254,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1130,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          319,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4914,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4248,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          118672,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          187,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1336,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2223,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4389,
+          32,
+          32,
+          2080
+        ]
+      },
+      "baseline": {
+        "first_after_full_scan": [
+          77200,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          69264,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4330,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          83331,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          76612,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          115479,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          192,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1361,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2191,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          46841,
+          1619,
+          32,
+          2080
+        ]
+      }
+    },
+    {
+      "baseline": {
+        "first_after_full_scan": [
+          85017,
+          3072,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          77715,
+          2304,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          4809,
+          137,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          86691,
+          2663,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          77005,
+          3072,
+          100,
+          6500
+        ],
+        "full_drain": [
+          115324,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          194,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1311,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2100,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          46036,
+          1619,
+          32,
+          2080
+        ]
+      },
+      "proposed": {
+        "first_after_full_scan": [
+          263,
+          1,
+          1,
+          65
+        ],
+        "descending_bounded_page": [
+          1135,
+          17,
+          17,
+          1105
+        ],
+        "limited_prefix_partial": [
+          302,
+          1,
+          1,
+          65
+        ],
+        "fragmented_page": [
+          4978,
+          100,
+          100,
+          6500
+        ],
+        "warm_default_page": [
+          4185,
+          100,
+          100,
+          6500
+        ],
+        "full_drain": [
+          120997,
+          3072,
+          3072,
+          43008
+        ],
+        "single_hit": [
+          192,
+          1,
+          1,
+          650
+        ],
+        "cold_miss": [
+          1319,
+          0,
+          16,
+          10400
+        ],
+        "narrow_default_page": [
+          2093,
+          44,
+          44,
+          28600
+        ],
+        "fragmented_miss_first": [
+          4100,
+          32,
+          32,
+          2080
+        ]
+      }
+    }
+  ]
+}

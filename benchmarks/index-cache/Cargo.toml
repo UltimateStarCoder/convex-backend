@@ -1,0 +1,13 @@
+[package]
+name = "convex-index-page-check"
+edition = "2024"
+version = "0.1.0"
+
+[dependencies]
+anyhow = "=1.0.103"
+bytes = "=1.11.1"
+imbl = "=7.0.2"
+itertools = "=0.15.0"
+
+[features]
+count_allocations = []
