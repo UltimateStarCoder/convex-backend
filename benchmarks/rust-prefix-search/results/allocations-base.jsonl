@@ -1,0 +1,12 @@
+{"case":"docs_typeahead_8","cap":8,"queries":48,"rounds":1,"ns_per_query":[],"matches":365,"checksum":"d8c15ddddcf6ec1d","allocations_per_query":19.729167}
+{"case":"docs_broad_65","cap":65,"queries":24,"rounds":1,"ns_per_query":[],"matches":1204,"checksum":"00ef14fa1c5ad9ba","allocations_per_query":87.375000}
+{"case":"docs_broad_full","cap":null,"queries":24,"rounds":1,"ns_per_query":[],"matches":4305,"checksum":"b7ca0da8137b87ce","allocations_per_query":287.541667}
+{"case":"docs_narrow_full","cap":null,"queries":48,"rounds":1,"ns_per_query":[],"matches":431,"checksum":"d2be11a05dc9812e","allocations_per_query":18.083333}
+{"case":"docs_hit_1","cap":1,"queries":32,"rounds":1,"ns_per_query":[],"matches":32,"checksum":"6033ff35ce3058fc","allocations_per_query":3.000000}
+{"case":"docs_miss","cap":65,"queries":32,"rounds":1,"ns_per_query":[],"matches":0,"checksum":"0000000000000000","allocations_per_query":1.000000}
+{"case":"sparse_8","cap":8,"queries":25,"rounds":1,"ns_per_query":[],"matches":200,"checksum":"3f0285c00e5f40cb","allocations_per_query":21.760000}
+{"case":"sparse_full","cap":null,"queries":25,"rounds":1,"ns_per_query":[],"matches":7665,"checksum":"a377d3086d4ec373","allocations_per_query":502.120000}
+{"case":"mixed_65","cap":65,"queries":25,"rounds":1,"ns_per_query":[],"matches":1625,"checksum":"01ebb46264a6449f","allocations_per_query":98.320000}
+{"case":"mixed_full","cap":null,"queries":25,"rounds":1,"ns_per_query":[],"matches":21108,"checksum":"381ac8130c7b99a1","allocations_per_query":1130.680000}
+{"case":"dense_8","cap":8,"queries":31,"rounds":1,"ns_per_query":[],"matches":248,"checksum":"5c5907dee3dbf250","allocations_per_query":19.000000}
+{"case":"dense_full","cap":null,"queries":31,"rounds":1,"ns_per_query":[],"matches":6442,"checksum":"d50f12f419c6ec22","allocations_per_query":218.806452}
