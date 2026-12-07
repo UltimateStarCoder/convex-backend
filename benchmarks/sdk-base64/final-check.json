@@ -1,0 +1,87 @@
+{
+  "base": "c55b6c25c8e4b671b0d6e4feb7523603347df554",
+  "candidate": "8068d510c1e432f9807f00e7462d796524dfca29",
+  "engines": [
+    {
+      "name": "Node v26.14.0",
+      "checks": {
+        "check": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": true
+        },
+        "fallback": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        }
+      }
+    },
+    {
+      "name": "Node v24.22.3",
+      "checks": {
+        "check": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        },
+        "fallback": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        }
+      }
+    },
+    {
+      "name": "JavaScriptCore (darwin 27.2.0)",
+      "checks": {
+        "check": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 0,
+          "detachedChecks": 1,
+          "crossRealmChecks": 0,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": true
+        },
+        "fallback": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 0,
+          "detachedChecks": 1,
+          "crossRealmChecks": 0,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        }
+      }
+    }
+  ]
+}

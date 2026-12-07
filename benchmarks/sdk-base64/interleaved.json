@@ -1,0 +1,676 @@
+{
+  "base": "c55b6c25c8e4b671b0d6e4feb7523603347df554",
+  "candidate": "8068d510c1e432f9807f00e7462d796524dfca29",
+  "engines": [
+    {
+      "name": "Node v26.14.0",
+      "checks": {
+        "check": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": true
+        },
+        "fallback": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        }
+      },
+      "interleaved": {
+        "summaries": {
+          "interleaved100": {
+            "speedupInterval": [
+              1.2585493319630012,
+              1.3869446192692696
+            ],
+            "aaInterval": [
+              0.8981816411635785,
+              1.0089555022442296
+            ],
+            "baselineNsPerOperation": 116227.56916666668,
+            "candidateNsPerOperation": 90503.68041666667,
+            "speedup": 1.3140534312650938,
+            "baselineVsBaseline": 0.9679085326320316
+          }
+        },
+        "samples": [
+          {
+            "order": "ABC",
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 131918667,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 107926208,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 136813375.00000003,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "BCA",
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 104191333.00000001,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 137327083,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 138556916,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "CAB",
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 141700917,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 132991125.00000001,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 99175458.00000001,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "ACB",
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 133818083,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 133675707.99999999,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 98361041.00000003,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "CBA",
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 128555750.00000001,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 101221958.00000003,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 140389250.00000003,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "BAC",
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 157364292,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 133725042.00000003,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 133939833.00000001,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "ABC",
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 135513666.99999997,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 107025458.00000001,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 149327166.00000003,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "BCA",
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 115038791.99999997,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 186080417,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 194908333.99999997,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "CAB",
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 233402709,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 151757165.99999997,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 109282625.00000003,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "ACB",
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 144499083.00000003,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 148723791,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 114814000,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "CBA",
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 189325041.99999997,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 114469167,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 148612500.00000003,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "BAC",
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 111011709,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 142089041.99999997,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 158196333,
+                "witness": 17570196
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "JavaScriptCore (darwin 27.2.0)",
+      "checks": {
+        "check": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 0,
+          "detachedChecks": 1,
+          "crossRealmChecks": 0,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": true
+        },
+        "fallback": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 0,
+          "detachedChecks": 1,
+          "crossRealmChecks": 0,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        }
+      },
+      "interleaved": {
+        "summaries": {
+          "interleaved100": {
+            "speedupInterval": [
+              1.715239477503629,
+              1.9832019197805968
+            ],
+            "aaInterval": [
+              0.8985554293134229,
+              1.0436426116838486
+            ],
+            "baselineNsPerOperation": 97933.33333333331,
+            "candidateNsPerOperation": 55050,
+            "speedup": 1.8177356158416456,
+            "baselineVsBaseline": 0.9982941964965062
+          }
+        },
+        "samples": [
+          {
+            "order": "ABC",
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 137880000,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 75479999.99999999,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 202600000,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "BCA",
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 67280000,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 117300000.00000001,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 145839999.99999997,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "CAB",
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 122300000.00000001,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 118179999.99999999,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 68899999.99999997,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "ACB",
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 121479999.99999999,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 116400000,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 67699999.99999999,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "CBA",
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 125160000,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 64840000,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 116859999.99999999,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "BAC",
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 190279999.99999997,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 177060000,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 114940000.00000003,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "ABC",
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 104040000.00000001,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 57520000.00000001,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 129280000,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "BCA",
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 84660000,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 124780000,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 112520000.00000001,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "CAB",
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 118860000.00000001,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 123200000.00000001,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 59240000.00000001,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "ACB",
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 109299999.99999999,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 106000000,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 58259999.99999999,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "CBA",
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 112300000.00000001,
+                "witness": 17570196
+              }
+            },
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 58340000,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 115700000.00000001,
+                "witness": 17570196
+              }
+            }
+          },
+          {
+            "order": "BAC",
+            "B": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 58200000.000000015,
+                "witness": 17570196
+              }
+            },
+            "A": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 110719999.99999997,
+                "witness": 17570196
+              }
+            },
+            "C": {
+              "interleaved100": {
+                "iterations": 1200,
+                "durationNs": 123220000,
+                "witness": 17570196
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

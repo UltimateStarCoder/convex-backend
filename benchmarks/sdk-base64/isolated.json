@@ -1,0 +1,1296 @@
+{
+  "base": "c55b6c25c8e4b671b0d6e4feb7523603347df554",
+  "candidate": "5bd42b4d93ff322eb098a542670a48a2d318d33e",
+  "engines": [
+    {
+      "name": "Node v26.14.0",
+      "checks": {
+        "check": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": true
+        },
+        "fallback": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 1419,
+          "detachedChecks": 1,
+          "crossRealmChecks": 1,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        }
+      },
+      "isolated": {
+        "encodePlain": {
+          "summaries": {
+            "encodePlain": {
+              "speedupInterval": [
+                0.9955001264198718,
+                1.0519665268519143
+              ],
+              "aaInterval": [
+                0.9892095152643074,
+                1.0306434355561802
+              ],
+              "baselineNsPerOperation": 723.2692227272728,
+              "candidateNsPerOperation": 718.2622159090907,
+              "speedup": 1.0134707212398189,
+              "baselineVsBaseline": 1.0092044456064562
+            }
+          },
+          "samples": [
+            {
+              "order": "ABC",
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 156002791.99999997,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 156707958,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 157704500,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "BCA",
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 153183916.99999997,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 155158833,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 154884166.99999997,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "CAB",
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 159313583.99999997,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 157992542,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 154852166.99999997,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "ACB",
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 156976250.00000003,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 154480374.99999997,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 154528208,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "CBA",
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 156585999.99999997,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 153412042,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 161384333,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "BAC",
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 171772624.99999997,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 181118250.00000003,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 164975542,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "ABC",
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 159982917,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 166903292,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 162912709,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "BCA",
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 158816499.99999997,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 156192250,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 158255541.00000003,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "CAB",
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 158734084,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 164686250,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 159031959,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "ACB",
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 157279583.99999997,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 156466124.99999997,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 158020416.99999997,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "CBA",
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 166180875,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 158014957.99999997,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 169722583,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "BAC",
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 168811458.00000003,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 169848457.99999997,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 227523291,
+                  "witness": 22880000
+                }
+              }
+            }
+          ]
+        },
+        "roundtripPlain": {
+          "summaries": {
+            "roundtripPlain": {
+              "speedupInterval": [
+                0.8601632357642325,
+                1.0194162203368418
+              ],
+              "aaInterval": [
+                0.9698066650343204,
+                1.014187075530412
+              ],
+              "baselineNsPerOperation": 2042.9009882352939,
+              "candidateNsPerOperation": 2050.2826,
+              "speedup": 1.0033644648031872,
+              "baselineVsBaseline": 1.0016161562027903
+            }
+          },
+          "samples": [
+            {
+              "order": "ABC",
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 195585958.00000003,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 290579250,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 287787042,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "BCA",
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 171924125,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 172112167.00000003,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 172445374.99999997,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "CAB",
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 177624125.00000003,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 195754583.99999997,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 177429166.99999997,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "ACB",
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 171404916,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 171011457.99999997,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 172324166.99999997,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "CBA",
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 172811459,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 169606125,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 172183292.00000003,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "BAC",
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 173437125,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 174078334,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 169665042,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "ABC",
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 172763250,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 176134334.00000003,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 171125707.99999997,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "BCA",
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 172978208,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 173870083,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 176336791.00000003,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "CAB",
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 172990583,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 173214833.99999997,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 201374375,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "ACB",
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 177613625,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 183143333,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 175110917,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "CBA",
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 172302875.00000003,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 206879791.99999997,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 170185375,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "BAC",
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 169113083.00000003,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 177760791,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 189723250,
+                  "witness": 349562468
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "JavaScriptCore (darwin 27.2.0)",
+      "checks": {
+        "check": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 0,
+          "detachedChecks": 1,
+          "crossRealmChecks": 0,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": true
+        },
+        "fallback": {
+          "binaryVectors": 1419,
+          "nodeBufferChecks": 0,
+          "detachedChecks": 1,
+          "crossRealmChecks": 0,
+          "resizableChecks": 1,
+          "sharedChecks": 1,
+          "arrayLikeChecks": 5,
+          "numericVectors": 10,
+          "nativeAvailable": false
+        }
+      },
+      "isolated": {
+        "encodePlain": {
+          "summaries": {
+            "encodePlain": {
+              "speedupInterval": [
+                0.9659804983748644,
+                1.015069725596041
+              ],
+              "aaInterval": [
+                0.9809877622377621,
+                1.0079707022834983
+              ],
+              "baselineNsPerOperation": 409.5,
+              "candidateNsPerOperation": 412.4545454545455,
+              "speedup": 1.0019895881100802,
+              "baselineVsBaseline": 0.9967457290387323
+            }
+          },
+          "samples": [
+            {
+              "order": "ABC",
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 94080000.00000001,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 88579999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 92280000,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "BCA",
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 89139999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 91520000.00000001,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 89780000,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "CAB",
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 89880000,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 89160000,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 92300000.00000001,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "ACB",
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 90540000.00000001,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 90479999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 90080000.00000001,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "CBA",
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 88959999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 88600000,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 89340000,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "BAC",
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 88920000.00000001,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 90259999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 88579999.99999999,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "ABC",
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 88600000,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 88699999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 89239999.99999999,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "BCA",
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 93419999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 99479999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 90700000.00000001,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "CAB",
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 96259999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 89920000.00000001,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 92259999.99999999,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "ACB",
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 88979999.99999999,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 90540000.00000001,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 93940000,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "CBA",
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 92840000,
+                  "witness": 22880000
+                }
+              },
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 91400000,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 93579999.99999999,
+                  "witness": 22880000
+                }
+              }
+            },
+            {
+              "order": "BAC",
+              "B": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 94980000.00000001,
+                  "witness": 22880000
+                }
+              },
+              "A": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 91480000.00000001,
+                  "witness": 22880000
+                }
+              },
+              "C": {
+                "encodePlain": {
+                  "iterations": 220000,
+                  "durationNs": 91400000,
+                  "witness": 22880000
+                }
+              }
+            }
+          ]
+        },
+        "roundtripPlain": {
+          "summaries": {
+            "roundtripPlain": {
+              "speedupInterval": [
+                0.9123944215281866,
+                1.054167541465463
+              ],
+              "aaInterval": [
+                0.7686434901158827,
+                1.0114631096290123
+              ],
+              "baselineNsPerOperation": 1137.5294117647059,
+              "candidateNsPerOperation": 1135.1764705882356,
+              "speedup": 0.9863014702983256,
+              "baselineVsBaseline": 0.9899502609262885
+            }
+          },
+          "samples": [
+            {
+              "order": "ABC",
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 100420000.00000001,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 95260000.00000001,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 137160000,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "BCA",
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 142279999.99999997,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 146700000.00000003,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 112760000.00000001,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "CAB",
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 95959999.99999999,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 97060000,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 99200000.00000001,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "ACB",
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 244439999.99999997,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 102380000,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 96720000,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "CBA",
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 96359999.99999999,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 96239999.99999999,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 95440000,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "BAC",
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 95900000,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 96320000.00000001,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 132239999.99999999,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "ABC",
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 97520000.00000001,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 186260000,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 98560000,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "BCA",
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 96880000,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 94820000,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 93080000.00000001,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "CAB",
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 95060000,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 92899999.99999997,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 101820000.00000001,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "ACB",
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 100380000,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 90820000.00000001,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 90160000,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "CBA",
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 94759999.99999999,
+                  "witness": 349562468
+                }
+              },
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 96260000.00000001,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 95079999.99999999,
+                  "witness": 349562468
+                }
+              }
+            },
+            {
+              "order": "BAC",
+              "B": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 93800000.00000001,
+                  "witness": 349562468
+                }
+              },
+              "A": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 92380000,
+                  "witness": 349562468
+                }
+              },
+              "C": {
+                "roundtripPlain": {
+                  "iterations": 85000,
+                  "durationNs": 91500000,
+                  "witness": 349562468
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
