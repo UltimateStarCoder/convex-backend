@@ -21,85 +21,85 @@
   "measurements": [
     {
       "docs_typeahead_8": {
-        "baseline_ns": 792.925390625,
-        "candidate_ns": 760.8619791666666,
+        "baseline_ns": 756.5320963541667,
+        "candidate_ns": 555.2096896701389,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 4020.1959635416665,
-        "candidate_ns": 2966.2272135416665,
+        "baseline_ns": 3973.0494791666665,
+        "candidate_ns": 2785.3912760416665,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 15820.80078125,
-        "candidate_ns": 13653.90625,
+        "baseline_ns": 13941.622395833334,
+        "candidate_ns": 10625.651041666666,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 808.4445963541667,
-        "candidate_ns": 568.7764485677084,
+        "baseline_ns": 711.0432942708334,
+        "candidate_ns": 541.4574032738095,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 132.433056640625,
-        "candidate_ns": 161.29658203125,
+        "baseline_ns": 133.5174560546875,
+        "candidate_ns": 129.34112548828125,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 57.701751708984375,
-        "candidate_ns": 58.71614074707031,
+        "baseline_ns": 56.739013671875,
+        "candidate_ns": 55.7177848815918,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 898.7686607142857,
-        "candidate_ns": 678.53515625,
+        "baseline_ns": 931.168125,
+        "candidate_ns": 649.111328125,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 25388.645,
-        "candidate_ns": 20211.806666666667,
+        "baseline_ns": 25668.4375,
+        "candidate_ns": 18894.236666666668,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4631.2890625,
-        "candidate_ns": 3469.279375,
+        "baseline_ns": 4280.013125,
+        "candidate_ns": 3054.0365625,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 53482.38285714286,
-        "candidate_ns": 38318.9575,
+        "baseline_ns": 54882.71,
+        "candidate_ns": 35580.1025,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1291.950226814516,
-        "candidate_ns": 1168.628125,
+        "baseline_ns": 1364.851058467742,
+        "candidate_ns": 1058.921370967742,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 8365.187903225806,
-        "candidate_ns": 7955.701612903225,
+        "baseline_ns": 8492.977419354838,
+        "candidate_ns": 6775.7338709677415,
         "matches": 6442,
         "queries": 31,
         "checksum": "d50f12f419c6ec22"
@@ -107,85 +107,85 @@
     },
     {
       "docs_typeahead_8": {
-        "baseline_ns": 755.9353515625,
-        "candidate_ns": 587.0022243923611,
+        "baseline_ns": 739.9875,
+        "candidate_ns": 564.6814236111111,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 3905.3681640625,
-        "candidate_ns": 2845.4227430555557,
+        "baseline_ns": 4048.6790364583335,
+        "candidate_ns": 2688.404296875,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 14302.354166666666,
-        "candidate_ns": 10531.105902777777,
+        "baseline_ns": 14064.01953125,
+        "candidate_ns": 10523.256076388889,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 716.6910807291666,
-        "candidate_ns": 552.46533203125,
+        "baseline_ns": 713.4033203125,
+        "candidate_ns": 555.4583333333334,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 131.81661376953124,
-        "candidate_ns": 127.7104736328125,
+        "baseline_ns": 132.3445556640625,
+        "candidate_ns": 131.47685546875,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 59.487979888916016,
-        "candidate_ns": 55.237770080566406,
+        "baseline_ns": 58.3343505859375,
+        "candidate_ns": 58.84138488769531,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 988.1510714285714,
-        "candidate_ns": 643.42125,
+        "baseline_ns": 892.561875,
+        "candidate_ns": 688.649140625,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 26331.0425,
-        "candidate_ns": 19291.945,
+        "baseline_ns": 25346.9775,
+        "candidate_ns": 19329.513333333332,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4575.8203125,
-        "candidate_ns": 3146.328125,
+        "baseline_ns": 4431.9009375,
+        "candidate_ns": 3091.1197916666665,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 60391.188571428575,
-        "candidate_ns": 36536.25,
+        "baseline_ns": 54546.67,
+        "candidate_ns": 36546.98,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1498.823966733871,
-        "candidate_ns": 1143.6533266129031,
+        "baseline_ns": 1338.37890625,
+        "candidate_ns": 1091.801008064516,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 9216.633064516129,
-        "candidate_ns": 7241.5154569892475,
+        "baseline_ns": 8251.310483870968,
+        "candidate_ns": 7067.820564516129,
         "matches": 6442,
         "queries": 31,
         "checksum": "d50f12f419c6ec22"
@@ -193,84 +193,600 @@
     },
     {
       "docs_typeahead_8": {
-        "baseline_ns": 791.650390625,
-        "candidate_ns": 589.66064453125,
+        "baseline_ns": 758.8053385416666,
+        "candidate_ns": 587.0655381944445,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 4353.190104166667,
-        "candidate_ns": 2870.831597222222,
+        "baseline_ns": 4031.73828125,
+        "candidate_ns": 2928.7834201388887,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 16569.553385416668,
-        "candidate_ns": 10878.255208333334,
+        "baseline_ns": 14106.716145833334,
+        "candidate_ns": 10736.502083333333,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 772.0540364583334,
-        "candidate_ns": 553.8307834201389,
+        "baseline_ns": 723.5893880208333,
+        "candidate_ns": 558.0647786458334,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 138.64962768554688,
-        "candidate_ns": 130.479931640625,
+        "baseline_ns": 127.99072265625,
+        "candidate_ns": 128.00140380859375,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 64.22901153564453,
-        "candidate_ns": 58.718360900878906,
+        "baseline_ns": 55.72652816772461,
+        "candidate_ns": 56.584197998046875,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 997.0125892857143,
-        "candidate_ns": 693.388671875,
+        "baseline_ns": 884.6321875,
+        "candidate_ns": 670.986328125,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 28483.2275,
-        "candidate_ns": 21032.568333333333,
+        "baseline_ns": 24799.27,
+        "candidate_ns": 19917.083333333332,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4601.0284375,
-        "candidate_ns": 3262.995,
+        "baseline_ns": 4253.1771875,
+        "candidate_ns": 3105.9547916666666,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 60308.33142857143,
-        "candidate_ns": 38064.1675,
+        "baseline_ns": 52548.96,
+        "candidate_ns": 35357.5,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1409.458039314516,
-        "candidate_ns": 1165.629133064516,
+        "baseline_ns": 1276.5613659274193,
+        "candidate_ns": 1108.913004032258,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 8250.40322580645,
+        "baseline_ns": 8033.405913978495,
+        "candidate_ns": 7085.545698924731,
+        "matches": 6442,
+        "queries": 31,
+        "checksum": "d50f12f419c6ec22"
+      }
+    },
+    {
+      "docs_typeahead_8": {
+        "baseline_ns": 743.4705729166667,
+        "candidate_ns": 599.3697374131945,
+        "matches": 365,
+        "queries": 48,
+        "checksum": "d8c15ddddcf6ec1d"
+      },
+      "docs_broad_65": {
+        "baseline_ns": 4006.103515625,
+        "candidate_ns": 2928.312934027778,
+        "matches": 1204,
+        "queries": 24,
+        "checksum": "00ef14fa1c5ad9ba"
+      },
+      "docs_broad_full": {
+        "baseline_ns": 14405.436197916666,
+        "candidate_ns": 11207.379166666668,
+        "matches": 4305,
+        "queries": 24,
+        "checksum": "b7ca0da8137b87ce"
+      },
+      "docs_narrow_full": {
+        "baseline_ns": 708.987109375,
+        "candidate_ns": 571.1873372395834,
+        "matches": 431,
+        "queries": 48,
+        "checksum": "d2be11a05dc9812e"
+      },
+      "docs_hit_1": {
+        "baseline_ns": 130.6177734375,
+        "candidate_ns": 136.97254638671876,
+        "matches": 32,
+        "queries": 32,
+        "checksum": "6033ff35ce3058fc"
+      },
+      "docs_miss": {
+        "baseline_ns": 55.552005767822266,
+        "candidate_ns": 59.27149200439453,
+        "matches": 0,
+        "queries": 32,
+        "checksum": "0000000000000000"
+      },
+      "sparse_8": {
+        "baseline_ns": 903.411484375,
+        "candidate_ns": 705.514375,
+        "matches": 200,
+        "queries": 25,
+        "checksum": "3f0285c00e5f40cb"
+      },
+      "sparse_full": {
+        "baseline_ns": 25150.835,
+        "candidate_ns": 20680.07,
+        "matches": 7665,
+        "queries": 25,
+        "checksum": "a377d3086d4ec373"
+      },
+      "mixed_65": {
+        "baseline_ns": 4448.5025,
+        "candidate_ns": 3342.005,
+        "matches": 1625,
+        "queries": 25,
+        "checksum": "01ebb46264a6449f"
+      },
+      "mixed_full": {
+        "baseline_ns": 55365.71428571428,
+        "candidate_ns": 38917.71,
+        "matches": 21108,
+        "queries": 25,
+        "checksum": "381ac8130c7b99a1"
+      },
+      "dense_8": {
+        "baseline_ns": 1322.8746219758063,
+        "candidate_ns": 1139.9278225806452,
+        "matches": 248,
+        "queries": 31,
+        "checksum": "5c5907dee3dbf250"
+      },
+      "dense_full": {
+        "baseline_ns": 8264.348387096774,
+        "candidate_ns": 7862.091397849463,
+        "matches": 6442,
+        "queries": 31,
+        "checksum": "d50f12f419c6ec22"
+      }
+    },
+    {
+      "docs_typeahead_8": {
+        "baseline_ns": 774.4873046875,
+        "candidate_ns": 560.56494140625,
+        "matches": 365,
+        "queries": 48,
+        "checksum": "d8c15ddddcf6ec1d"
+      },
+      "docs_broad_65": {
+        "baseline_ns": 4001.98046875,
+        "candidate_ns": 2792.8693576388887,
+        "matches": 1204,
+        "queries": 24,
+        "checksum": "00ef14fa1c5ad9ba"
+      },
+      "docs_broad_full": {
+        "baseline_ns": 14595.6484375,
+        "candidate_ns": 10485.503125,
+        "matches": 4305,
+        "queries": 24,
+        "checksum": "b7ca0da8137b87ce"
+      },
+      "docs_narrow_full": {
+        "baseline_ns": 712.6057942708334,
+        "candidate_ns": 549.3819444444445,
+        "matches": 431,
+        "queries": 48,
+        "checksum": "d2be11a05dc9812e"
+      },
+      "docs_hit_1": {
+        "baseline_ns": 129.449462890625,
+        "candidate_ns": 130.92752685546876,
+        "matches": 32,
+        "queries": 32,
+        "checksum": "6033ff35ce3058fc"
+      },
+      "docs_miss": {
+        "baseline_ns": 56.01072311401367,
+        "candidate_ns": 56.50393295288086,
+        "matches": 0,
+        "queries": 32,
+        "checksum": "0000000000000000"
+      },
+      "sparse_8": {
+        "baseline_ns": 875.078125,
+        "candidate_ns": 663.212890625,
+        "matches": 200,
+        "queries": 25,
+        "checksum": "3f0285c00e5f40cb"
+      },
+      "sparse_full": {
+        "baseline_ns": 25623.02,
+        "candidate_ns": 18577.638333333332,
+        "matches": 7665,
+        "queries": 25,
+        "checksum": "a377d3086d4ec373"
+      },
+      "mixed_65": {
+        "baseline_ns": 4236.6928125,
+        "candidate_ns": 3045.0520833333335,
+        "matches": 1625,
+        "queries": 25,
+        "checksum": "01ebb46264a6449f"
+      },
+      "mixed_full": {
+        "baseline_ns": 52005.625,
+        "candidate_ns": 34742.5,
+        "matches": 21108,
+        "queries": 25,
+        "checksum": "381ac8130c7b99a1"
+      },
+      "dense_8": {
+        "baseline_ns": 1266.7328629032259,
+        "candidate_ns": 1087.0841733870968,
+        "matches": 248,
+        "queries": 31,
+        "checksum": "5c5907dee3dbf250"
+      },
+      "dense_full": {
+        "baseline_ns": 7930.836021505376,
+        "candidate_ns": 6991.935483870968,
+        "matches": 6442,
+        "queries": 31,
+        "checksum": "d50f12f419c6ec22"
+      }
+    },
+    {
+      "docs_typeahead_8": {
+        "baseline_ns": 836.1681315104166,
+        "candidate_ns": 571.2325846354166,
+        "matches": 365,
+        "queries": 48,
+        "checksum": "d8c15ddddcf6ec1d"
+      },
+      "docs_broad_65": {
+        "baseline_ns": 5165.866536458333,
+        "candidate_ns": 2982.2139756944443,
+        "matches": 1204,
+        "queries": 24,
+        "checksum": "00ef14fa1c5ad9ba"
+      },
+      "docs_broad_full": {
+        "baseline_ns": 18378.11111111111,
+        "candidate_ns": 11421.007291666667,
+        "matches": 4305,
+        "queries": 24,
+        "checksum": "b7ca0da8137b87ce"
+      },
+      "docs_narrow_full": {
+        "baseline_ns": 806.2269694010416,
+        "candidate_ns": 550.6930881076389,
+        "matches": 431,
+        "queries": 48,
+        "checksum": "d2be11a05dc9812e"
+      },
+      "docs_hit_1": {
+        "baseline_ns": 136.52852783203124,
+        "candidate_ns": 128.6224365234375,
+        "matches": 32,
+        "queries": 32,
+        "checksum": "6033ff35ce3058fc"
+      },
+      "docs_miss": {
+        "baseline_ns": 58.88334655761719,
+        "candidate_ns": 56.401729583740234,
+        "matches": 0,
+        "queries": 32,
+        "checksum": "0000000000000000"
+      },
+      "sparse_8": {
+        "baseline_ns": 891.2425,
+        "candidate_ns": 668.173828125,
+        "matches": 200,
+        "queries": 25,
+        "checksum": "3f0285c00e5f40cb"
+      },
+      "sparse_full": {
+        "baseline_ns": 25431.355,
+        "candidate_ns": 20686.805,
+        "matches": 7665,
+        "queries": 25,
+        "checksum": "a377d3086d4ec373"
+      },
+      "mixed_65": {
+        "baseline_ns": 4295.0,
+        "candidate_ns": 3283.4462499999995,
+        "matches": 1625,
+        "queries": 25,
+        "checksum": "01ebb46264a6449f"
+      },
+      "mixed_full": {
+        "baseline_ns": 54956.045,
+        "candidate_ns": 43871.25,
+        "matches": 21108,
+        "queries": 25,
+        "checksum": "381ac8130c7b99a1"
+      },
+      "dense_8": {
+        "baseline_ns": 1361.17578125,
+        "candidate_ns": 1218.7752016129032,
+        "matches": 248,
+        "queries": 31,
+        "checksum": "5c5907dee3dbf250"
+      },
+      "dense_full": {
+        "baseline_ns": 9259.74435483871,
+        "candidate_ns": 7869.354838709677,
+        "matches": 6442,
+        "queries": 31,
+        "checksum": "d50f12f419c6ec22"
+      }
+    },
+    {
+      "docs_typeahead_8": {
+        "baseline_ns": 770.3009440104166,
+        "candidate_ns": 572.6499565972222,
+        "matches": 365,
+        "queries": 48,
+        "checksum": "d8c15ddddcf6ec1d"
+      },
+      "docs_broad_65": {
+        "baseline_ns": 3988.5660807291665,
+        "candidate_ns": 2917.046440972222,
+        "matches": 1204,
+        "queries": 24,
+        "checksum": "00ef14fa1c5ad9ba"
+      },
+      "docs_broad_full": {
+        "baseline_ns": 14709.907552083334,
+        "candidate_ns": 11391.40625,
+        "matches": 4305,
+        "queries": 24,
+        "checksum": "b7ca0da8137b87ce"
+      },
+      "docs_narrow_full": {
+        "baseline_ns": 731.0927083333333,
+        "candidate_ns": 541.9944661458334,
+        "matches": 431,
+        "queries": 48,
+        "checksum": "d2be11a05dc9812e"
+      },
+      "docs_hit_1": {
+        "baseline_ns": 129.61475830078126,
+        "candidate_ns": 126.351416015625,
+        "matches": 32,
+        "queries": 32,
+        "checksum": "6033ff35ce3058fc"
+      },
+      "docs_miss": {
+        "baseline_ns": 55.5645637512207,
+        "candidate_ns": 56.626319885253906,
+        "matches": 0,
+        "queries": 32,
+        "checksum": "0000000000000000"
+      },
+      "sparse_8": {
+        "baseline_ns": 903.76296875,
+        "candidate_ns": 652.79953125,
+        "matches": 200,
+        "queries": 25,
+        "checksum": "3f0285c00e5f40cb"
+      },
+      "sparse_full": {
+        "baseline_ns": 25315.4175,
+        "candidate_ns": 18656.458333333332,
+        "matches": 7665,
+        "queries": 25,
+        "checksum": "a377d3086d4ec373"
+      },
+      "mixed_65": {
+        "baseline_ns": 4581.9921875,
+        "candidate_ns": 2961.6145833333335,
+        "matches": 1625,
+        "queries": 25,
+        "checksum": "01ebb46264a6449f"
+      },
+      "mixed_full": {
+        "baseline_ns": 54269.58,
+        "candidate_ns": 34807.395,
+        "matches": 21108,
+        "queries": 25,
+        "checksum": "381ac8130c7b99a1"
+      },
+      "dense_8": {
+        "baseline_ns": 1316.920866935484,
+        "candidate_ns": 1090.360383064516,
+        "matches": 248,
+        "queries": 31,
+        "checksum": "5c5907dee3dbf250"
+      },
+      "dense_full": {
+        "baseline_ns": 8357.425806451613,
+        "candidate_ns": 7200.016801075269,
+        "matches": 6442,
+        "queries": 31,
+        "checksum": "d50f12f419c6ec22"
+      }
+    },
+    {
+      "docs_typeahead_8": {
+        "baseline_ns": 766.0970052083334,
+        "candidate_ns": 569.1370442708334,
+        "matches": 365,
+        "queries": 48,
+        "checksum": "d8c15ddddcf6ec1d"
+      },
+      "docs_broad_65": {
+        "baseline_ns": 4130.357421875,
+        "candidate_ns": 2785.5451388888887,
+        "matches": 1204,
+        "queries": 24,
+        "checksum": "00ef14fa1c5ad9ba"
+      },
+      "docs_broad_full": {
+        "baseline_ns": 14100.532552083334,
+        "candidate_ns": 10737.369791666666,
+        "matches": 4305,
+        "queries": 24,
+        "checksum": "b7ca0da8137b87ce"
+      },
+      "docs_narrow_full": {
+        "baseline_ns": 714.8329427083333,
+        "candidate_ns": 573.7982855902778,
+        "matches": 431,
+        "queries": 48,
+        "checksum": "d2be11a05dc9812e"
+      },
+      "docs_hit_1": {
+        "baseline_ns": 131.7596435546875,
+        "candidate_ns": 126.20899658203125,
+        "matches": 32,
+        "queries": 32,
+        "checksum": "6033ff35ce3058fc"
+      },
+      "docs_miss": {
+        "baseline_ns": 56.503135681152344,
+        "candidate_ns": 54.33623123168945,
+        "matches": 0,
+        "queries": 32,
+        "checksum": "0000000000000000"
+      },
+      "sparse_8": {
+        "baseline_ns": 881.614609375,
+        "candidate_ns": 656.23046875,
+        "matches": 200,
+        "queries": 25,
+        "checksum": "3f0285c00e5f40cb"
+      },
+      "sparse_full": {
+        "baseline_ns": 23894.305,
+        "candidate_ns": 19715.903333333332,
+        "matches": 7665,
+        "queries": 25,
+        "checksum": "a377d3086d4ec373"
+      },
+      "mixed_65": {
+        "baseline_ns": 4184.7915625,
+        "candidate_ns": 2977.890625,
+        "matches": 1625,
+        "queries": 25,
+        "checksum": "01ebb46264a6449f"
+      },
+      "mixed_full": {
+        "baseline_ns": 51299.375,
+        "candidate_ns": 34550.3125,
+        "matches": 21108,
+        "queries": 25,
+        "checksum": "381ac8130c7b99a1"
+      },
+      "dense_8": {
+        "baseline_ns": 1297.226814516129,
+        "candidate_ns": 1073.2232862903227,
+        "matches": 248,
+        "queries": 31,
+        "checksum": "5c5907dee3dbf250"
+      },
+      "dense_full": {
+        "baseline_ns": 8632.929838709677,
+        "candidate_ns": 6886.676747311828,
+        "matches": 6442,
+        "queries": 31,
+        "checksum": "d50f12f419c6ec22"
+      }
+    },
+    {
+      "docs_typeahead_8": {
+        "baseline_ns": 767.3447916666667,
+        "candidate_ns": 555.8403862847222,
+        "matches": 365,
+        "queries": 48,
+        "checksum": "d8c15ddddcf6ec1d"
+      },
+      "docs_broad_65": {
+        "baseline_ns": 4039.4967447916665,
+        "candidate_ns": 2707.5286458333335,
+        "matches": 1204,
+        "queries": 24,
+        "checksum": "00ef14fa1c5ad9ba"
+      },
+      "docs_broad_full": {
+        "baseline_ns": 14607.91015625,
+        "candidate_ns": 10106.625868055555,
+        "matches": 4305,
+        "queries": 24,
+        "checksum": "b7ca0da8137b87ce"
+      },
+      "docs_narrow_full": {
+        "baseline_ns": 722.2520833333333,
+        "candidate_ns": 519.6959635416666,
+        "matches": 431,
+        "queries": 48,
+        "checksum": "d2be11a05dc9812e"
+      },
+      "docs_hit_1": {
+        "baseline_ns": 130.4239990234375,
+        "candidate_ns": 132.9742431640625,
+        "matches": 32,
+        "queries": 32,
+        "checksum": "6033ff35ce3058fc"
+      },
+      "docs_miss": {
+        "baseline_ns": 56.05014419555664,
+        "candidate_ns": 57.49368667602539,
+        "matches": 0,
+        "queries": 32,
+        "checksum": "0000000000000000"
+      },
+      "sparse_8": {
+        "baseline_ns": 875.01625,
+        "candidate_ns": 665.93421875,
+        "matches": 200,
+        "queries": 25,
+        "checksum": "3f0285c00e5f40cb"
+      },
+      "sparse_full": {
+        "baseline_ns": 25452.395,
+        "candidate_ns": 18727.986666666668,
+        "matches": 7665,
+        "queries": 25,
+        "checksum": "a377d3086d4ec373"
+      },
+      "mixed_65": {
+        "baseline_ns": 4484.6353125,
+        "candidate_ns": 3022.421875,
+        "matches": 1625,
+        "queries": 25,
+        "checksum": "01ebb46264a6449f"
+      },
+      "mixed_full": {
+        "baseline_ns": 54192.5,
+        "candidate_ns": 36649.1675,
+        "matches": 21108,
+        "queries": 25,
+        "checksum": "381ac8130c7b99a1"
+      },
+      "dense_8": {
+        "baseline_ns": 1298.0090725806451,
+        "candidate_ns": 1133.7365927419355,
+        "matches": 248,
+        "queries": 31,
+        "checksum": "5c5907dee3dbf250"
+      },
+      "dense_full": {
+        "baseline_ns": 8362.062903225806,
         "candidate_ns": 7274.445564516129,
         "matches": 6442,
         "queries": 31,
@@ -279,85 +795,85 @@
     },
     {
       "docs_typeahead_8": {
-        "baseline_ns": 733.24921875,
-        "candidate_ns": 562.6604817708334,
+        "baseline_ns": 844.0212890625,
+        "candidate_ns": 608.5151041666667,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 3947.4827473958335,
-        "candidate_ns": 2822.1571180555557,
+        "baseline_ns": 4753.2822265625,
+        "candidate_ns": 2995.0358072916665,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 14384.440104166666,
-        "candidate_ns": 9985.242708333333,
+        "baseline_ns": 18111.979166666668,
+        "candidate_ns": 10650.390625,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 768.8069661458334,
-        "candidate_ns": 539.0511610243055,
+        "baseline_ns": 1142.3170572916667,
+        "candidate_ns": 554.4275716145834,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 129.48455810546875,
-        "candidate_ns": 126.3544677734375,
+        "baseline_ns": 142.7764892578125,
+        "candidate_ns": 129.339599609375,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 54.84199523925781,
-        "candidate_ns": 57.03528594970703,
+        "baseline_ns": 60.33786392211913,
+        "candidate_ns": 55.380027770996094,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 862.6191071428572,
-        "candidate_ns": 666.588515625,
+        "baseline_ns": 947.7257291666666,
+        "candidate_ns": 694.837265625,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 24817.1875,
-        "candidate_ns": 20901.875,
+        "baseline_ns": 28031.6675,
+        "candidate_ns": 20929.72333333333,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4435.7290625,
-        "candidate_ns": 3383.4896875,
+        "baseline_ns": 6375.703125,
+        "candidate_ns": 3195.1171875,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 52953.125,
-        "candidate_ns": 38238.23,
+        "baseline_ns": 55690.24,
+        "candidate_ns": 35056.5625,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1369.8704637096773,
-        "candidate_ns": 1185.1058467741937,
+        "baseline_ns": 1439.8101058467741,
+        "candidate_ns": 1102.5117943548387,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 8341.129032258064,
-        "candidate_ns": 7740.031586021505,
+        "baseline_ns": 9485.450806451612,
+        "candidate_ns": 6998.235887096775,
         "matches": 6442,
         "queries": 31,
         "checksum": "d50f12f419c6ec22"
@@ -365,85 +881,85 @@
     },
     {
       "docs_typeahead_8": {
-        "baseline_ns": 797.2649739583334,
-        "candidate_ns": 582.6370442708334,
+        "baseline_ns": 888.617578125,
+        "candidate_ns": 646.1046223958333,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 4089.7490234375,
-        "candidate_ns": 2844.220269097222,
+        "baseline_ns": 6323.920572916667,
+        "candidate_ns": 3103.990234375,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 15151.747395833334,
-        "candidate_ns": 10392.96875,
+        "baseline_ns": 24859.15798611111,
+        "candidate_ns": 12238.010416666666,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 751.5977864583333,
-        "candidate_ns": 542.0599888392857,
+        "baseline_ns": 1029.2528483072917,
+        "candidate_ns": 608.6335720486111,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 133.135986328125,
-        "candidate_ns": 126.64591064453126,
+        "baseline_ns": 175.69351196289062,
+        "candidate_ns": 173.1958984375,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 64.53450775146484,
-        "candidate_ns": 55.78184127807617,
+        "baseline_ns": 75.34090423583984,
+        "candidate_ns": 58.67195129394531,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 1003.2515178571429,
-        "candidate_ns": 679.90890625,
+        "baseline_ns": 1193.5625,
+        "candidate_ns": 722.63671875,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 28214.27,
-        "candidate_ns": 19294.791666666668,
+        "baseline_ns": 40958.54000000001,
+        "candidate_ns": 21903.403333333332,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4589.7915625,
-        "candidate_ns": 3019.3228125,
+        "baseline_ns": 6265.8075,
+        "candidate_ns": 3581.09375,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 54187.085,
-        "candidate_ns": 35813.855,
+        "baseline_ns": 83893.88666666667,
+        "candidate_ns": 38418.75,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1322.6541078629032,
-        "candidate_ns": 1157.0732862903226,
+        "baseline_ns": 1685.7620967741937,
+        "candidate_ns": 1119.9974798387098,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 8553.629032258064,
-        "candidate_ns": 7413.558467741936,
+        "baseline_ns": 9605.88064516129,
+        "candidate_ns": 7351.870295698925,
         "matches": 6442,
         "queries": 31,
         "checksum": "d50f12f419c6ec22"
@@ -451,85 +967,85 @@
     },
     {
       "docs_typeahead_8": {
-        "baseline_ns": 739.1710286458333,
-        "candidate_ns": 585.4424370659722,
+        "baseline_ns": 822.5775553385416,
+        "candidate_ns": 611.5044270833333,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 4119.005208333333,
-        "candidate_ns": 2791.8294270833335,
+        "baseline_ns": 4325.127604166667,
+        "candidate_ns": 3132.310546875,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 14882.704427083334,
-        "candidate_ns": 10451.027777777777,
+        "baseline_ns": 15598.19921875,
+        "candidate_ns": 15332.638541666667,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 745.3369140625,
-        "candidate_ns": 540.9342447916666,
+        "baseline_ns": 792.3177083333334,
+        "candidate_ns": 729.8312174479166,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 130.09847412109374,
-        "candidate_ns": 128.20841064453126,
+        "baseline_ns": 134.7651123046875,
+        "candidate_ns": 149.8148681640625,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 55.89326477050781,
-        "candidate_ns": 55.79853057861328,
+        "baseline_ns": 62.04907226562501,
+        "candidate_ns": 62.94218444824219,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 890.3274107142857,
-        "candidate_ns": 666.11328125,
+        "baseline_ns": 959.1852678571429,
+        "candidate_ns": 822.122421875,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 24942.7075,
-        "candidate_ns": 20153.403333333332,
+        "baseline_ns": 26781.4575,
+        "candidate_ns": 21488.681666666667,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4404.921875,
-        "candidate_ns": 3123.8802083333335,
+        "baseline_ns": 4538.3075,
+        "candidate_ns": 3542.864375,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 52915.0,
-        "candidate_ns": 37538.02,
+        "baseline_ns": 56897.78,
+        "candidate_ns": 43007.71,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1290.742691532258,
-        "candidate_ns": 1158.0560483870968,
+        "baseline_ns": 1309.281502016129,
+        "candidate_ns": 1173.0090725806451,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 8127.856182795699,
-        "candidate_ns": 7494.791666666667,
+        "baseline_ns": 8452.250806451613,
+        "candidate_ns": 7840.641801075269,
         "matches": 6442,
         "queries": 31,
         "checksum": "d50f12f419c6ec22"
@@ -537,85 +1053,85 @@
     },
     {
       "docs_typeahead_8": {
-        "baseline_ns": 754.98046875,
-        "candidate_ns": 569.6184895833334,
+        "baseline_ns": 854.2615885416667,
+        "candidate_ns": 591.0441080729166,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 3965.5081380208335,
-        "candidate_ns": 2825.6022135416665,
+        "baseline_ns": 4033.5830078125,
+        "candidate_ns": 3053.0779079861113,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 14105.576822916666,
-        "candidate_ns": 10247.482291666667,
+        "baseline_ns": 14311.305989583334,
+        "candidate_ns": 12544.358333333334,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 720.4373046875,
-        "candidate_ns": 534.396716889881,
+        "baseline_ns": 716.2326171875,
+        "candidate_ns": 614.36181640625,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 130.4351806640625,
-        "candidate_ns": 127.57059326171876,
+        "baseline_ns": 130.2154541015625,
+        "candidate_ns": 150.17242431640625,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 55.137001037597656,
-        "candidate_ns": 55.8025016784668,
+        "baseline_ns": 67.02613830566406,
+        "candidate_ns": 57.09489440917969,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 870.1413392857143,
-        "candidate_ns": 661.93359375,
+        "baseline_ns": 947.0721428571428,
+        "candidate_ns": 669.241484375,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 25157.291666666668,
-        "candidate_ns": 19074.445,
+        "baseline_ns": 26150.8325,
+        "candidate_ns": 22202.083333333332,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4281.4453125,
-        "candidate_ns": 3136.7360416666666,
+        "baseline_ns": 4920.8334374999995,
+        "candidate_ns": 3188.1640625,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 51443.545,
-        "candidate_ns": 38579.375,
+        "baseline_ns": 53424.76,
+        "candidate_ns": 36009.895,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1275.87890625,
-        "candidate_ns": 1153.4022177419354,
+        "baseline_ns": 1406.664818548387,
+        "candidate_ns": 1179.5488911290322,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 7925.201612903225,
-        "candidate_ns": 7385.69623655914,
+        "baseline_ns": 8316.33064516129,
+        "candidate_ns": 8027.554032258065,
         "matches": 6442,
         "queries": 31,
         "checksum": "d50f12f419c6ec22"
@@ -623,85 +1139,85 @@
     },
     {
       "docs_typeahead_8": {
-        "baseline_ns": 749.0533203125,
-        "candidate_ns": 584.9338107638889,
+        "baseline_ns": 796.2537760416667,
+        "candidate_ns": 563.2776150173611,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 3873.9964192708335,
-        "candidate_ns": 2824.5625,
+        "baseline_ns": 4366.916015625,
+        "candidate_ns": 2792.8873697916665,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 14130.26171875,
-        "candidate_ns": 10568.185416666667,
+        "baseline_ns": 15021.845486111111,
+        "candidate_ns": 10725.303125,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 721.2782552083333,
-        "candidate_ns": 555.1825629340278,
+        "baseline_ns": 761.0486979166667,
+        "candidate_ns": 542.6454535590278,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 146.06900024414062,
-        "candidate_ns": 130.04150390625,
+        "baseline_ns": 135.4736328125,
+        "candidate_ns": 131.661474609375,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 56.03091049194336,
-        "candidate_ns": 56.760467529296875,
+        "baseline_ns": 59.41708755493164,
+        "candidate_ns": 57.07486343383789,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 873.375703125,
-        "candidate_ns": 653.8444531250001,
+        "baseline_ns": 985.032578125,
+        "candidate_ns": 684.915390625,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 25034.6875,
-        "candidate_ns": 19098.333333333332,
+        "baseline_ns": 28484.48,
+        "candidate_ns": 19441.32,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4231.4584375,
-        "candidate_ns": 3157.7689583333336,
+        "baseline_ns": 4686.5234375,
+        "candidate_ns": 3197.1875,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 53838.545,
-        "candidate_ns": 35079.27,
+        "baseline_ns": 55718.09714285714,
+        "candidate_ns": 38234.895,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1274.996849798387,
-        "candidate_ns": 1141.0617943548386,
+        "baseline_ns": 1353.9514868951612,
+        "candidate_ns": 1134.2615927419354,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 8162.5786290322585,
-        "candidate_ns": 7284.610215053764,
+        "baseline_ns": 9041.33064516129,
+        "candidate_ns": 7275.9018817204305,
         "matches": 6442,
         "queries": 31,
         "checksum": "d50f12f419c6ec22"
@@ -709,85 +1225,85 @@
     },
     {
       "docs_typeahead_8": {
-        "baseline_ns": 738.6365885416667,
-        "candidate_ns": 588.7813042534722,
+        "baseline_ns": 789.6931966145834,
+        "candidate_ns": 612.8607855902778,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 3977.7698567708335,
-        "candidate_ns": 2827.3200954861113,
+        "baseline_ns": 5030.585611979167,
+        "candidate_ns": 3009.5666232638887,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 14273.384114583334,
-        "candidate_ns": 10120.009375,
+        "baseline_ns": 18037.54296875,
+        "candidate_ns": 11489.203125,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 717.8873697916666,
-        "candidate_ns": 545.7627883184524,
+        "baseline_ns": 851.6066080729166,
+        "candidate_ns": 597.7809895833333,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 128.58428955078125,
-        "candidate_ns": 132.02108154296874,
+        "baseline_ns": 140.17486572265625,
+        "candidate_ns": 138.2695556640625,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 55.4356575012207,
-        "candidate_ns": 60.18701934814453,
+        "baseline_ns": 59.03371047973633,
+        "candidate_ns": 59.637386322021484,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 875.3683035714286,
-        "candidate_ns": 664.72984375,
+        "baseline_ns": 993.9546428571429,
+        "candidate_ns": 706.627578125,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 26000.4175,
-        "candidate_ns": 21425.138333333332,
+        "baseline_ns": 27007.085,
+        "candidate_ns": 20926.805,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4640.65125,
-        "candidate_ns": 3359.3878125,
+        "baseline_ns": 4719.5571875,
+        "candidate_ns": 3378.5546875,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 52195.415,
-        "candidate_ns": 38801.665,
+        "baseline_ns": 57115.474285714285,
+        "candidate_ns": 40420.41500000001,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1279.6696068548388,
-        "candidate_ns": 1426.4585433467741,
+        "baseline_ns": 1392.0951360887098,
+        "candidate_ns": 1199.6808467741935,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 8221.404032258064,
-        "candidate_ns": 8473.790322580646,
+        "baseline_ns": 8690.120967741936,
+        "candidate_ns": 7444.247983870968,
         "matches": 6442,
         "queries": 31,
         "checksum": "d50f12f419c6ec22"
@@ -795,601 +1311,85 @@
     },
     {
       "docs_typeahead_8": {
-        "baseline_ns": 769.5231119791666,
-        "candidate_ns": 590.86328125,
+        "baseline_ns": 768.649609375,
+        "candidate_ns": 603.3347981770834,
         "matches": 365,
         "queries": 48,
         "checksum": "d8c15ddddcf6ec1d"
       },
       "docs_broad_65": {
-        "baseline_ns": 3967.1494140625,
-        "candidate_ns": 3791.1513671875,
+        "baseline_ns": 3971.7610677083335,
+        "candidate_ns": 3053.4756944444443,
         "matches": 1204,
         "queries": 24,
         "checksum": "00ef14fa1c5ad9ba"
       },
       "docs_broad_full": {
-        "baseline_ns": 15063.747395833334,
-        "candidate_ns": 10703.015625000002,
+        "baseline_ns": 14440.157552083334,
+        "candidate_ns": 11049.30625,
         "matches": 4305,
         "queries": 24,
         "checksum": "b7ca0da8137b87ce"
       },
       "docs_narrow_full": {
-        "baseline_ns": 740.4703776041666,
-        "candidate_ns": 568.2124565972222,
+        "baseline_ns": 710.9944661458334,
+        "candidate_ns": 615.0806206597222,
         "matches": 431,
         "queries": 48,
         "checksum": "d2be11a05dc9812e"
       },
       "docs_hit_1": {
-        "baseline_ns": 132.99713134765625,
-        "candidate_ns": 129.17735595703124,
+        "baseline_ns": 130.040478515625,
+        "candidate_ns": 137.725830078125,
         "matches": 32,
         "queries": 32,
         "checksum": "6033ff35ce3058fc"
       },
       "docs_miss": {
-        "baseline_ns": 56.903045654296875,
-        "candidate_ns": 58.45371627807617,
+        "baseline_ns": 56.682743072509766,
+        "candidate_ns": 59.39928436279297,
         "matches": 0,
         "queries": 32,
         "checksum": "0000000000000000"
       },
       "sparse_8": {
-        "baseline_ns": 863.206328125,
-        "candidate_ns": 750.13671875,
+        "baseline_ns": 879.36203125,
+        "candidate_ns": 708.876953125,
         "matches": 200,
         "queries": 25,
         "checksum": "3f0285c00e5f40cb"
       },
       "sparse_full": {
-        "baseline_ns": 24831.0425,
-        "candidate_ns": 19033.40166666667,
+        "baseline_ns": 25621.9775,
+        "candidate_ns": 20534.236666666668,
         "matches": 7665,
         "queries": 25,
         "checksum": "a377d3086d4ec373"
       },
       "mixed_65": {
-        "baseline_ns": 4310.7421875,
-        "candidate_ns": 3760.84625,
+        "baseline_ns": 4379.010625,
+        "candidate_ns": 3269.84375,
         "matches": 1625,
         "queries": 25,
         "checksum": "01ebb46264a6449f"
       },
       "mixed_full": {
-        "baseline_ns": 51925.21,
-        "candidate_ns": 62302.5,
+        "baseline_ns": 53155.835,
+        "candidate_ns": 38135.3125,
         "matches": 21108,
         "queries": 25,
         "checksum": "381ac8130c7b99a1"
       },
       "dense_8": {
-        "baseline_ns": 1298.8070816532259,
-        "candidate_ns": 1245.774495967742,
+        "baseline_ns": 1298.3765120967741,
+        "candidate_ns": 1143.225,
         "matches": 248,
         "queries": 31,
         "checksum": "5c5907dee3dbf250"
       },
       "dense_full": {
-        "baseline_ns": 7830.645161290323,
-        "candidate_ns": 8360.41061827957,
-        "matches": 6442,
-        "queries": 31,
-        "checksum": "d50f12f419c6ec22"
-      }
-    },
-    {
-      "docs_typeahead_8": {
-        "baseline_ns": 750.433984375,
-        "candidate_ns": 593.3273111979166,
-        "matches": 365,
-        "queries": 48,
-        "checksum": "d8c15ddddcf6ec1d"
-      },
-      "docs_broad_65": {
-        "baseline_ns": 3879.1910807291665,
-        "candidate_ns": 2876.0490451388887,
-        "matches": 1204,
-        "queries": 24,
-        "checksum": "00ef14fa1c5ad9ba"
-      },
-      "docs_broad_full": {
-        "baseline_ns": 14022.678385416666,
-        "candidate_ns": 10312.5875,
-        "matches": 4305,
-        "queries": 24,
-        "checksum": "b7ca0da8137b87ce"
-      },
-      "docs_narrow_full": {
-        "baseline_ns": 704.4053385416667,
-        "candidate_ns": 555.1011827256945,
-        "matches": 431,
-        "queries": 48,
-        "checksum": "d2be11a05dc9812e"
-      },
-      "docs_hit_1": {
-        "baseline_ns": 130.09744873046876,
-        "candidate_ns": 132.1477294921875,
-        "matches": 32,
-        "queries": 32,
-        "checksum": "6033ff35ce3058fc"
-      },
-      "docs_miss": {
-        "baseline_ns": 55.42389678955078,
-        "candidate_ns": 55.73479080200195,
-        "matches": 0,
-        "queries": 32,
-        "checksum": "0000000000000000"
-      },
-      "sparse_8": {
-        "baseline_ns": 874.886015625,
-        "candidate_ns": 660.602265625,
-        "matches": 200,
-        "queries": 25,
-        "checksum": "3f0285c00e5f40cb"
-      },
-      "sparse_full": {
-        "baseline_ns": 24532.9175,
-        "candidate_ns": 19272.291666666668,
-        "matches": 7665,
-        "queries": 25,
-        "checksum": "a377d3086d4ec373"
-      },
-      "mixed_65": {
-        "baseline_ns": 4282.47375,
-        "candidate_ns": 3033.6197916666665,
-        "matches": 1625,
-        "queries": 25,
-        "checksum": "01ebb46264a6449f"
-      },
-      "mixed_full": {
-        "baseline_ns": 54183.75,
-        "candidate_ns": 36782.2925,
-        "matches": 21108,
-        "queries": 25,
-        "checksum": "381ac8130c7b99a1"
-      },
-      "dense_8": {
-        "baseline_ns": 1270.691658266129,
-        "candidate_ns": 1143.7290322580645,
-        "matches": 248,
-        "queries": 31,
-        "checksum": "5c5907dee3dbf250"
-      },
-      "dense_full": {
-        "baseline_ns": 8073.420967741936,
-        "candidate_ns": 7689.0678763440865,
-        "matches": 6442,
-        "queries": 31,
-        "checksum": "d50f12f419c6ec22"
-      }
-    },
-    {
-      "docs_typeahead_8": {
-        "baseline_ns": 758.54765625,
-        "candidate_ns": 608.50244140625,
-        "matches": 365,
-        "queries": 48,
-        "checksum": "d8c15ddddcf6ec1d"
-      },
-      "docs_broad_65": {
-        "baseline_ns": 4005.4251302083335,
-        "candidate_ns": 2882.342230902778,
-        "matches": 1204,
-        "queries": 24,
-        "checksum": "00ef14fa1c5ad9ba"
-      },
-      "docs_broad_full": {
-        "baseline_ns": 14451.822916666666,
-        "candidate_ns": 10645.530208333334,
-        "matches": 4305,
-        "queries": 24,
-        "checksum": "b7ca0da8137b87ce"
-      },
-      "docs_narrow_full": {
-        "baseline_ns": 712.88515625,
-        "candidate_ns": 552.2912868923611,
-        "matches": 431,
-        "queries": 48,
-        "checksum": "d2be11a05dc9812e"
-      },
-      "docs_hit_1": {
-        "baseline_ns": 129.323828125,
-        "candidate_ns": 138.7969970703125,
-        "matches": 32,
-        "queries": 32,
-        "checksum": "6033ff35ce3058fc"
-      },
-      "docs_miss": {
-        "baseline_ns": 56.387901306152344,
-        "candidate_ns": 56.18159103393555,
-        "matches": 0,
-        "queries": 32,
-        "checksum": "0000000000000000"
-      },
-      "sparse_8": {
-        "baseline_ns": 875.224609375,
-        "candidate_ns": 664.86328125,
-        "matches": 200,
-        "queries": 25,
-        "checksum": "3f0285c00e5f40cb"
-      },
-      "sparse_full": {
-        "baseline_ns": 24784.445,
-        "candidate_ns": 19786.318333333333,
-        "matches": 7665,
-        "queries": 25,
-        "checksum": "a377d3086d4ec373"
-      },
-      "mixed_65": {
-        "baseline_ns": 4288.41125,
-        "candidate_ns": 3044.44,
-        "matches": 1625,
-        "queries": 25,
-        "checksum": "01ebb46264a6449f"
-      },
-      "mixed_full": {
-        "baseline_ns": 53492.08,
-        "candidate_ns": 35644.1675,
-        "matches": 21108,
-        "queries": 25,
-        "checksum": "381ac8130c7b99a1"
-      },
-      "dense_8": {
-        "baseline_ns": 1303.8316532258063,
-        "candidate_ns": 1166.7675403225805,
-        "matches": 248,
-        "queries": 31,
-        "checksum": "5c5907dee3dbf250"
-      },
-      "dense_full": {
-        "baseline_ns": 7995.5975806451615,
-        "candidate_ns": 7438.227822580645,
-        "matches": 6442,
-        "queries": 31,
-        "checksum": "d50f12f419c6ec22"
-      }
-    },
-    {
-      "docs_typeahead_8": {
-        "baseline_ns": 751.4241536458334,
-        "candidate_ns": 567.3760308159722,
-        "matches": 365,
-        "queries": 48,
-        "checksum": "d8c15ddddcf6ec1d"
-      },
-      "docs_broad_65": {
-        "baseline_ns": 4124.1318359375,
-        "candidate_ns": 2699.7884114583335,
-        "matches": 1204,
-        "queries": 24,
-        "checksum": "00ef14fa1c5ad9ba"
-      },
-      "docs_broad_full": {
-        "baseline_ns": 14770.94140625,
-        "candidate_ns": 10487.3046875,
-        "matches": 4305,
-        "queries": 24,
-        "checksum": "b7ca0da8137b87ce"
-      },
-      "docs_narrow_full": {
-        "baseline_ns": 697.5830078125,
-        "candidate_ns": 546.8130115327381,
-        "matches": 431,
-        "queries": 48,
-        "checksum": "d2be11a05dc9812e"
-      },
-      "docs_hit_1": {
-        "baseline_ns": 130.36092529296874,
-        "candidate_ns": 130.7596923828125,
-        "matches": 32,
-        "queries": 32,
-        "checksum": "6033ff35ce3058fc"
-      },
-      "docs_miss": {
-        "baseline_ns": 55.83747100830078,
-        "candidate_ns": 56.540489196777344,
-        "matches": 0,
-        "queries": 32,
-        "checksum": "0000000000000000"
-      },
-      "sparse_8": {
-        "baseline_ns": 884.72328125,
-        "candidate_ns": 686.165390625,
-        "matches": 200,
-        "queries": 25,
-        "checksum": "3f0285c00e5f40cb"
-      },
-      "sparse_full": {
-        "baseline_ns": 24444.513333333332,
-        "candidate_ns": 20140.0,
-        "matches": 7665,
-        "queries": 25,
-        "checksum": "a377d3086d4ec373"
-      },
-      "mixed_65": {
-        "baseline_ns": 4281.9921875,
-        "candidate_ns": 3235.8334375,
-        "matches": 1625,
-        "queries": 25,
-        "checksum": "01ebb46264a6449f"
-      },
-      "mixed_full": {
-        "baseline_ns": 52466.25,
-        "candidate_ns": 35479.7925,
-        "matches": 21108,
-        "queries": 25,
-        "checksum": "381ac8130c7b99a1"
-      },
-      "dense_8": {
-        "baseline_ns": 1272.7339969758063,
-        "candidate_ns": 1127.6503024193548,
-        "matches": 248,
-        "queries": 31,
-        "checksum": "5c5907dee3dbf250"
-      },
-      "dense_full": {
-        "baseline_ns": 7948.112231182796,
-        "candidate_ns": 7449.288306451613,
-        "matches": 6442,
-        "queries": 31,
-        "checksum": "d50f12f419c6ec22"
-      }
-    },
-    {
-      "docs_typeahead_8": {
-        "baseline_ns": 755.7399739583333,
-        "candidate_ns": 572.5165473090278,
-        "matches": 365,
-        "queries": 48,
-        "checksum": "d8c15ddddcf6ec1d"
-      },
-      "docs_broad_65": {
-        "baseline_ns": 3976.0472005208335,
-        "candidate_ns": 2805.908203125,
-        "matches": 1204,
-        "queries": 24,
-        "checksum": "00ef14fa1c5ad9ba"
-      },
-      "docs_broad_full": {
-        "baseline_ns": 14346.734375,
-        "candidate_ns": 9887.542708333332,
-        "matches": 4305,
-        "queries": 24,
-        "checksum": "b7ca0da8137b87ce"
-      },
-      "docs_narrow_full": {
-        "baseline_ns": 725.2387369791667,
-        "candidate_ns": 533.4653862847222,
-        "matches": 431,
-        "queries": 48,
-        "checksum": "d2be11a05dc9812e"
-      },
-      "docs_hit_1": {
-        "baseline_ns": 127.8076171875,
-        "candidate_ns": 129.59544677734374,
-        "matches": 32,
-        "queries": 32,
-        "checksum": "6033ff35ce3058fc"
-      },
-      "docs_miss": {
-        "baseline_ns": 55.16306686401367,
-        "candidate_ns": 56.418418884277344,
-        "matches": 0,
-        "queries": 32,
-        "checksum": "0000000000000000"
-      },
-      "sparse_8": {
-        "baseline_ns": 877.50328125,
-        "candidate_ns": 660.592421875,
-        "matches": 200,
-        "queries": 25,
-        "checksum": "3f0285c00e5f40cb"
-      },
-      "sparse_full": {
-        "baseline_ns": 24949.27,
-        "candidate_ns": 19668.82,
-        "matches": 7665,
-        "queries": 25,
-        "checksum": "a377d3086d4ec373"
-      },
-      "mixed_65": {
-        "baseline_ns": 4334.7003125,
-        "candidate_ns": 2956.09375,
-        "matches": 1625,
-        "queries": 25,
-        "checksum": "01ebb46264a6449f"
-      },
-      "mixed_full": {
-        "baseline_ns": 54780.415,
-        "candidate_ns": 35468.75,
-        "matches": 21108,
-        "queries": 25,
-        "checksum": "381ac8130c7b99a1"
-      },
-      "dense_8": {
-        "baseline_ns": 1297.6310483870968,
-        "candidate_ns": 1139.579133064516,
-        "matches": 248,
-        "queries": 31,
-        "checksum": "5c5907dee3dbf250"
-      },
-      "dense_full": {
-        "baseline_ns": 7987.45497311828,
-        "candidate_ns": 7147.457661290323,
-        "matches": 6442,
-        "queries": 31,
-        "checksum": "d50f12f419c6ec22"
-      }
-    },
-    {
-      "docs_typeahead_8": {
-        "baseline_ns": 755.8403645833333,
-        "candidate_ns": 580.8580186631945,
-        "matches": 365,
-        "queries": 48,
-        "checksum": "d8c15ddddcf6ec1d"
-      },
-      "docs_broad_65": {
-        "baseline_ns": 3972.6695963541665,
-        "candidate_ns": 2933.439887152778,
-        "matches": 1204,
-        "queries": 24,
-        "checksum": "00ef14fa1c5ad9ba"
-      },
-      "docs_broad_full": {
-        "baseline_ns": 14302.13671875,
-        "candidate_ns": 10778.428125,
-        "matches": 4305,
-        "queries": 24,
-        "checksum": "b7ca0da8137b87ce"
-      },
-      "docs_narrow_full": {
-        "baseline_ns": 762.060546875,
-        "candidate_ns": 581.9188523065476,
-        "matches": 431,
-        "queries": 48,
-        "checksum": "d2be11a05dc9812e"
-      },
-      "docs_hit_1": {
-        "baseline_ns": 133.84246826171875,
-        "candidate_ns": 135.68775634765626,
-        "matches": 32,
-        "queries": 32,
-        "checksum": "6033ff35ce3058fc"
-      },
-      "docs_miss": {
-        "baseline_ns": 56.12595748901367,
-        "candidate_ns": 59.305511474609375,
-        "matches": 0,
-        "queries": 32,
-        "checksum": "0000000000000000"
-      },
-      "sparse_8": {
-        "baseline_ns": 875.706328125,
-        "candidate_ns": 698.118515625,
-        "matches": 200,
-        "queries": 25,
-        "checksum": "3f0285c00e5f40cb"
-      },
-      "sparse_full": {
-        "baseline_ns": 25835.73,
-        "candidate_ns": 20235.625,
-        "matches": 7665,
-        "queries": 25,
-        "checksum": "a377d3086d4ec373"
-      },
-      "mixed_65": {
-        "baseline_ns": 4224.5834375,
-        "candidate_ns": 3336.12,
-        "matches": 1625,
-        "queries": 25,
-        "checksum": "01ebb46264a6449f"
-      },
-      "mixed_full": {
-        "baseline_ns": 52740.42,
-        "candidate_ns": 41471.46,
-        "matches": 21108,
-        "queries": 25,
-        "checksum": "381ac8130c7b99a1"
-      },
-      "dense_8": {
-        "baseline_ns": 1324.6282762096773,
-        "candidate_ns": 1317.7545362903227,
-        "matches": 248,
-        "queries": 31,
-        "checksum": "5c5907dee3dbf250"
-      },
-      "dense_full": {
-        "baseline_ns": 8215.390322580644,
-        "candidate_ns": 8270.105510752688,
-        "matches": 6442,
-        "queries": 31,
-        "checksum": "d50f12f419c6ec22"
-      }
-    },
-    {
-      "docs_typeahead_8": {
-        "baseline_ns": 773.1092447916667,
-        "candidate_ns": 618.8123697916667,
-        "matches": 365,
-        "queries": 48,
-        "checksum": "d8c15ddddcf6ec1d"
-      },
-      "docs_broad_65": {
-        "baseline_ns": 3931.2880859375,
-        "candidate_ns": 2851.9964192708335,
-        "matches": 1204,
-        "queries": 24,
-        "checksum": "00ef14fa1c5ad9ba"
-      },
-      "docs_broad_full": {
-        "baseline_ns": 14578.993489583334,
-        "candidate_ns": 10628.08125,
-        "matches": 4305,
-        "queries": 24,
-        "checksum": "b7ca0da8137b87ce"
-      },
-      "docs_narrow_full": {
-        "baseline_ns": 727.8699869791667,
-        "candidate_ns": 555.1350911458334,
-        "matches": 431,
-        "queries": 48,
-        "checksum": "d2be11a05dc9812e"
-      },
-      "docs_hit_1": {
-        "baseline_ns": 128.58988037109376,
-        "candidate_ns": 132.7423095703125,
-        "matches": 32,
-        "queries": 32,
-        "checksum": "6033ff35ce3058fc"
-      },
-      "docs_miss": {
-        "baseline_ns": 56.742191314697266,
-        "candidate_ns": 57.8223876953125,
-        "matches": 0,
-        "queries": 32,
-        "checksum": "0000000000000000"
-      },
-      "sparse_8": {
-        "baseline_ns": 890.865859375,
-        "candidate_ns": 683.636015625,
-        "matches": 200,
-        "queries": 25,
-        "checksum": "3f0285c00e5f40cb"
-      },
-      "sparse_full": {
-        "baseline_ns": 25333.02,
-        "candidate_ns": 19318.471666666668,
-        "matches": 7665,
-        "queries": 25,
-        "checksum": "a377d3086d4ec373"
-      },
-      "mixed_65": {
-        "baseline_ns": 4444.3359375,
-        "candidate_ns": 3037.725625,
-        "matches": 1625,
-        "queries": 25,
-        "checksum": "01ebb46264a6449f"
-      },
-      "mixed_full": {
-        "baseline_ns": 52138.545,
-        "candidate_ns": 35679.0625,
-        "matches": 21108,
-        "queries": 25,
-        "checksum": "381ac8130c7b99a1"
-      },
-      "dense_8": {
-        "baseline_ns": 1287.9703881048388,
-        "candidate_ns": 1144.2246975806452,
-        "matches": 248,
-        "queries": 31,
-        "checksum": "5c5907dee3dbf250"
-      },
-      "dense_full": {
-        "baseline_ns": 8100.470430107527,
-        "candidate_ns": 7359.822580645161,
+        "baseline_ns": 8093.917741935484,
+        "candidate_ns": 7196.3481182795695,
         "matches": 6442,
         "queries": 31,
         "checksum": "d50f12f419c6ec22"
@@ -1398,115 +1398,115 @@
   ],
   "estimates": {
     "all": {
-      "speedup": 1.2944480412888404,
+      "speedup": 1.3430468446826698,
       "ci95": [
-        1.2648918279036505,
-        1.317121503497946
+        1.2945395782988314,
+        1.3670364649110551
       ]
     },
     "capped": {
-      "speedup": 1.2948844373699935,
+      "speedup": 1.361437612782113,
       "ci95": [
-        1.2634363110068674,
-        1.3139908989516293
+        1.3265880960200578,
+        1.3782861684388517
       ]
     },
     "full": {
-      "speedup": 1.2913040193126313,
+      "speedup": 1.3355117917327233,
       "ci95": [
-        1.266795203222339,
-        1.31992797638592
+        1.2881075995397384,
+        1.359281810572493
       ]
     },
     "docs": {
-      "speedup": 1.336799051686407,
+      "speedup": 1.354715105944793,
       "ci95": [
-        1.3213984377764234,
-        1.382686751725372
+        1.3177561296741087,
+        1.4434944085299284
       ]
     },
     "docs_typeahead_8": {
-      "speedup": 1.294518818431985,
+      "speedup": 1.3543368992374725,
       "ci95": [
-        1.2625853232476514,
-        1.3200316698451804
+        1.3104512899819065,
+        1.3816192335264457
       ]
     },
     "docs_broad_65": {
-      "speedup": 1.3941945399432072,
+      "speedup": 1.4578551788167644,
       "ci95": [
-        1.3715385725296692,
-        1.4183311708618778
+        1.3765914725981367,
+        1.563584719834494
       ]
     },
     "docs_broad_full": {
-      "speedup": 1.3919610708969037,
+      "speedup": 1.3251863790318825,
       "ci95": [
-        1.3581056252500652,
-        1.4254910224560424
+        1.302609318845798,
+        1.480969784418026
       ]
     },
     "docs_narrow_full": {
-      "speedup": 1.3132709070066486,
+      "speedup": 1.3051535743675824,
       "ci95": [
-        1.2991731069443595,
-        1.3778697156612005
+        1.2457913532679352,
+        1.4024787140944532
       ]
     },
     "docs_hit_1": {
-      "speedup": 1.005846249920231,
+      "speedup": 1.0101896604455045,
       "ci95": [
-        0.9844849338721332,
-        1.0295700075475736
+        0.9801025705356825,
+        1.0289542420395583
       ]
     },
     "docs_miss": {
-      "speedup": 0.987356425391114,
+      "speedup": 0.9913271312099077,
       "ci95": [
-        0.9777492520157541,
-        1.0016977900835768
+        0.9848425910295332,
+        1.0410377525267125
       ]
     },
     "sparse_8": {
-      "speedup": 1.3206273214186321,
+      "speedup": 1.3386504923836995,
       "ci95": [
-        1.303128915115077,
-        1.335754549802735
+        1.3077791184027054,
+        1.4066173945468565
       ]
     },
     "sparse_full": {
-      "speedup": 1.274854010046844,
+      "speedup": 1.3009297522392727,
       "ci95": [
-        1.252605188214651,
-        1.3113366542194547
+        1.2385600987871723,
+        1.358532654843073
       ]
     },
     "mixed_65": {
-      "speedup": 1.3950010929807353,
+      "speedup": 1.4033577239461124,
       "ci95": [
-        1.3316597378993997,
-        1.4321998137336054
+        1.3680634987085782,
+        1.4886109468308675
       ]
     },
     "mixed_full": {
-      "speedup": 1.4672069121471667,
+      "speedup": 1.4841932175902306,
       "ci95": [
-        1.3848215516251667,
-        1.5130201705457287
+        1.4226354604552602,
+        1.4968878175145715
       ]
     },
     "dense_8": {
-      "speedup": 1.1174254668374877,
+      "speedup": 1.1789010602769205,
       "ci95": [
-        1.1061873183735007,
-        1.138693233963975
+        1.1511826097137954,
+        1.2097652384602022
       ]
     },
     "dense_full": {
-      "speedup": 1.0762969953338994,
+      "speedup": 1.164055682389395,
       "ci95": [
-        1.0514707954429112,
-        1.1175239297152146
+        1.1337737776777879,
+        1.2426405402574523
       ]
     }
   }

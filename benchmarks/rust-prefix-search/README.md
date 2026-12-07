@@ -4,13 +4,13 @@ The native executable calls the selected revision's `ART::iter_prefix` directly,
 
 ## Results on the proposed revision
 
-On an arm64 Mac, commit `c6d59feba291c6313f7f623f583b17ce0d2379b8` achieved a 1.29× aggregate traversal speedup (95% paired-bootstrap interval 1.26–1.32×). There were 16 alternating-order pairs and ten equally weighted productive workloads. The four documentation-prefix workloads together achieved 1.34× (1.32–1.38×). Exact first hits and misses had similar timings on both revisions. The measurements apply to this in-memory iterator and these inputs.
+On an arm64 Mac, commit `8b811bb3796578644de314f0b4a3adc1439ce37d` achieved a 1.34× aggregate traversal speedup (95% paired-bootstrap interval 1.29–1.37×). There were 16 alternating-order pairs and ten equally weighted productive workloads. The four documentation-prefix workloads together achieved 1.35× (1.32–1.44×). Exact first hits and misses had similar timings on both revisions. The measurements apply to this in-memory iterator and these inputs.
 
 | Held-out workload | Paired speedup | Allocations + reallocations per query, upstream → candidate |
 | --- | ---: | ---: |
-| Documentation typeahead, first 8 | 1.30× | 19.73 → 14.15 |
-| Broad documentation prefix, first 65 | 1.39× | 87.38 → 58.17 |
-| Broad documentation prefix, full scan | 1.39× | 287.54 → 187.54 |
+| Documentation typeahead, first 8 | 1.35× | 19.73 → 14.15 |
+| Broad documentation prefix, first 65 | 1.46× | 87.38 → 58.17 |
+| Broad documentation prefix, full scan | 1.33× | 287.54 → 187.54 |
 | Exact first hit | 1.01× | 3 → 3 |
 | Missing prefix | 0.99× | 1 → 1 |
 
@@ -24,7 +24,7 @@ From this kit's directory, set `repo` to your checkout and `candidate` to the co
 
 ```sh
 repo=/path/to/convex-backend
-candidate=c6d59feba291c6313f7f623f583b17ce0d2379b8
+candidate=8b811bb3796578644de314f0b4a3adc1439ce37d
 lab=$(mktemp -d)
 
 rustup toolchain install nightly-2026-06-28 --profile minimal
@@ -44,6 +44,17 @@ Each command creates a release executable for timing and a second executable wit
 ```
 
 The oracle is a `BTreeMap<Vec<u8>, u64>`. For every tested prefix, it selects all keys starting with those bytes in sorted order. The runner compares exact key bytes and associated values in sequence, including empty results and scans truncated to 0, 1, 8, 16, 64, or 65 entries. It checks empty and interior keys, prefixes ending inside compressed paths, fanout growth and shrinkage boundaries, overwrites, removals, and copy-on-write snapshots. A mismatch exits with a failing assertion. On the reference revision, each split performs 7,616 sequence checks and 3,016 mutations.
+
+## Check value iteration order
+
+The separate `value_order` binary writes the full sequence from `ART::iter_values` after each insertion and deletion, then repeats the scan on a saved snapshot. The inputs exercise all four internal node sizes. Both revisions produced identical files containing 1,543 sequences and 595,212 values.
+
+```sh
+(cd "$lab/base" && cargo +nightly-2026-06-28 run --quiet --locked --release --bin value_order) > "$lab/base-values.txt"
+(cd "$lab/candidate" && cargo +nightly-2026-06-28 run --quiet --locked --release --bin value_order) > "$lab/candidate-values.txt"
+cmp "$lab/base-values.txt" "$lab/candidate-values.txt"
+wc -lw "$lab/candidate-values.txt"
+```
 
 ## Measure time and allocations
 
